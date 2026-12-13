@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STOKVIN — Trendyol'da gerçek net kârını gör</title>
-<meta name="description" content="Trendyol satıcıları için kâr paneli, günlük rapor, soru cevaplama ve fatura iptali. Komisyonu tarifeden değil, Trendyol'un ödediği hakedişten okur. Onayınız olmadan mağazanıza hiçbir şey gönderilmez.">
+<meta name="description" content="Trendyol satıcıları için kâr paneli, günlük rapor, soru cevaplama ve fatura iptali (yakında). Komisyonu tarifeden değil, Trendyol'un ödediği hakedişten okur. Onayınız olmadan mağazanıza hiçbir şey gönderilmez.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%230D3B66' stroke-linecap='butt'%3E%3Crect x='5.5' y='5.5' width='53' height='53' rx='12.5' stroke-width='7'/%3E%3Cg transform='translate(15.5,10) scale(0.61111)' stroke-width='13'%3E%3Cpath d='M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{
@@ -294,8 +294,11 @@ details p{margin-top:14px;color:var(--soluk);font-size:15.5px;max-width:74ch}
 .kapanis .altyazi{margin-inline:auto;text-align:center;max-width:52ch}
 
 footer{border-top:1px solid var(--cizgi);padding:52px 0 34px;font-size:14.5px}
-.altizgara{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px}
-@media (max-width:760px){.altizgara{grid-template-columns:1fr}}
+.altizgara{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1.2fr;gap:36px}
+@media (max-width:900px){.altizgara{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.altizgara{grid-template-columns:1fr}}
+footer li a{display:inline-block;padding:7px 0;min-height:24px}
+.altson span{display:block}
 footer h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk);margin:0 0 14px}
 footer ul{list-style:none;padding:0;margin:0}
 footer li{margin-bottom:9px}
@@ -321,7 +324,7 @@ footer a:hover{color:var(--murekkep)}
 <div class="taslakbant">
   <strong>Şu an tanıtım sayfası.</strong>
   Fiyatlar kesin; panel henüz açılmadı. Üyelik ve ödeme kurulduğunda buradan
-  duyuracağız. Yasal metinleri avukat okumadı.
+  duyuracağız.
 </div>
 
 <header>
@@ -349,6 +352,8 @@ footer a:hover{color:var(--murekkep)}
       <a href="#eklenti">Chrome eklentisi</a>
       <a href="#kurulum">Kurulum</a>
       <a href="#fiyat">Fiyat</a>
+      <a href="#sss">Sık sorulanlar</a>
+      <a href="iletisim.html">İletişim</a>
       </div>
       <a class="dugme bos" href="giris.html">Giriş</a>
     </nav>
@@ -552,8 +557,7 @@ footer a:hover{color:var(--murekkep)}
       <div class="kartkutu">
         <h3>Fatura iptali</h3>
         <p>
-          İade gelen siparişin faturası panelde listelenir; onayladığında fatura programında iptal edilir. İptal Gelişmiş ve Profesyonel pakette var. Özellik kapalı doğar, açmak da kapatmak da senin elinde. Şimdilik
-          yalnız <b>BIEN</b> kullanan mağazalarda çalışır. Teslim edilmiş ama faturası kesilmemiş siparişlerin listesi her pakette var. Panel fatura <b>kesmez</b>,
+          İade gelen siparişin faturası panelde listelenir; onayladığında fatura programında iptal edilir. Bu özellik <b>yakında</b> geliyor; şu an çalışmıyor. Geldiğinde Gelişmiş ve Profesyonel pakette olacak, kapalı doğacak, açmak da kapatmak da senin elinde olacak. İlk olarak yalnız <b>BIEN</b> kullanan mağazalar için gelecek. Teslim edilmiş ama faturası kesilmemiş siparişlerin listesi her pakette var. Panel fatura <b>kesmez</b>,
           sadece hatırlatır.
         </p>
       </div>
@@ -640,9 +644,9 @@ footer a:hover{color:var(--murekkep)}
         </div>
         <div class="ekranyorum">
           <div class="yorumbas">Günün yorumu</div>
-          Masa lambası üç gündür zararda: ürün ₺201 barem sınırının altına düştüğü için kargo
-          ₺40,99'a çıkmış. Fiyatı ₺112'ye çekersen adet başı ₺4,20 kâra döner. Kablosuz şarj
-          standı dün 14 adet satmış, kârın yarısı ondan geliyor.
+          Masa lambası üç gündür zararda: ₺109'luk fiyatta her satış ₺3,10 götürüyor. Fiyatı
+          ₺119'a çekersen adet başı yaklaşık ₺3,70 kâra döner. Kablosuz şarj standı dün 14
+          adet satmış ve yaklaşık ₺420 net kâr bırakmış.
         </div>
         <div class="ornekyazi">
           Rakamlar ve yorum <strong>örnektir</strong>. Yazılı yorum Gelişmiş ve Profesyonel
@@ -701,7 +705,7 @@ footer a:hover{color:var(--murekkep)}
               </tr>
               <tr>
                 <td>Masa lambası</td><td>Sen</td><td class="sag">₺119,00</td>
-                <td class="sag">₺109,00</td><td class="sag">₺104,50</td>
+                <td class="sag">₺109,00</td><td class="sag">₺114,00</td>
                 <td style="color:var(--soluk);font-size:13px">kutu sende, dokunmadı</td>
               </tr>
               <tr>
@@ -952,7 +956,7 @@ footer a:hover{color:var(--murekkep)}
       <li><strong>Maliyet girmediğin üründe kâr hesabı yapılmaz.</strong> Tahmin edilmez, "maliyet gir" yazar.</li>
       <li><strong>Stok ve ürün gönderme yok.</strong> Stok güncellemek, ürün açmak, sipariş onaylamak bu programda hiç yok; hiçbir ayarla açılmaz.</li>
       <li><strong>Fiyatı kendiliğinden değiştirmez.</strong> Otomatik fiyat güncelleme kapalı gelir. Sen açarsan, yalnız koyduğun taban fiyatın üstünde çalışır.</li>
-      <li><strong>Fatura kesme yok.</strong> Kesilmesi gerekenler listelenir ama kesilmez; iade faturası iptali de Gelişmiş ve Profesyonel pakette, şimdilik yalnız BIEN kullananlarda ve sen açarsan.</li>
+      <li><strong>Fatura kesme yok.</strong> Kesilmesi gerekenler listelenir ama kesilmez; iade faturası iptali yakında gelecek (Gelişmiş ve Profesyonel pakette, ilk olarak BIEN kullananlarda, sen açarsan).</li>
     </ul>
   </div>
 </section>
@@ -968,20 +972,20 @@ footer a:hover{color:var(--murekkep)}
     </p>
     <p class="altyazi">
       Ücretsiz pakette yapay zekâ soru taslağı, yorum analizi ve kopya ilan takibi yok;
-      bunlar Başlangıç'tan itibaren gelir. BIEN ile fatura iptali, günlük
-      raporun yazılı yorumu ve otomatik fiyat güncelleme Gelişmiş ve Profesyonel pakette var.
+      bunlar Başlangıç'tan itibaren gelir. Günlük
+      raporun yazılı yorumu ve otomatik fiyat güncelleme Gelişmiş ve Profesyonel pakette var. BIEN ile fatura iptali de bu paketlerde olacak; yakında geliyor.
       Ücretsiz ve Başlangıç'ta günlük raporun rakamları gelir, rakibin fiyat hareketlerini
       görürsün, fiyatı Trendyol'a sen girersin.
     </p>
     <p class="altyazi">
       Ücretsiz paket, hesabın açıldığı günden itibaren 30 gün kullanılır; süre bitince devam
       etmek için bir paket seçersin. Bir mağaza ücretsiz paketi yalnız bir kez kullanabilir.
-      Yıllık ödeyene %20 indirim. Fiyatlara %20 KDV dahildir.
+      Yıllık ödemede aylık karşılığı daha düşüktür; tutarlar aşağıda yazılı. Fiyatlara %20 KDV dahildir.
     </p>
 
     <div class="donem" role="group" aria-label="Ödeme dönemi" hidden>
       <button type="button" class="donemdugme" data-donem="aylik" aria-pressed="true">Aylık</button>
-      <button type="button" class="donemdugme" data-donem="yillik" aria-pressed="false">Yıllık %20 indirimli</button>
+      <button type="button" class="donemdugme" data-donem="yillik" aria-pressed="false">Yıllık</button>
     </div>
 
     <div class="izgara dort paketler">
@@ -1007,7 +1011,7 @@ footer a:hover{color:var(--murekkep)}
           <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
           <li>Excel ile toplu maliyet girişi</li>
         </ul>
-        <a class="dugme bos" href="giris.html" style="text-align:center">Başla</a>
+        <a class="dugme bos" href="giris.html?paket=ucretsiz" style="text-align:center">Başla</a>
       </div>
       <div class="paket">
         <div class="paketad">Başlangıç</div>
@@ -1031,7 +1035,7 @@ footer a:hover{color:var(--murekkep)}
           <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
           <li>Excel ile toplu maliyet girişi</li>
         </ul>
-        <a class="dugme bos" href="giris.html" style="text-align:center">Başla</a>
+        <a class="dugme bos" href="giris.html?paket=baslangic" style="text-align:center">Başla</a>
       </div>
       <div class="paket">
         <div class="paketad">Gelişmiş</div>
@@ -1051,11 +1055,11 @@ footer a:hover{color:var(--murekkep)}
           <li>Stok bitme tahmini ve ölü stok listesi</li>
           <li>Kampanya kârı ve barem önerisi</li>
           <li>Zarar ve buybox kaybı uyarısı</li>
-          <li>BIEN ile fatura iptali</li>
+          <li>BIEN ile fatura iptali (yakında)</li>
           <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
           <li>Excel ile toplu maliyet girişi</li>
         </ul>
-        <a class="dugme dolu" href="giris.html" style="text-align:center">Başla</a>
+        <a class="dugme dolu" href="giris.html?paket=gelismis" style="text-align:center">Başla</a>
       </div>
       <div class="paket">
         <div class="paketad">Profesyonel</div>
@@ -1075,16 +1079,16 @@ footer a:hover{color:var(--murekkep)}
           <li>Stok bitme tahmini ve ölü stok listesi</li>
           <li>Kampanya kârı ve barem önerisi</li>
           <li>Zarar ve buybox kaybı uyarısı</li>
-          <li>BIEN ile fatura iptali</li>
+          <li>BIEN ile fatura iptali (yakında)</li>
           <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
           <li>Excel ile toplu maliyet girişi</li>
         </ul>
-        <a class="dugme bos" href="giris.html" style="text-align:center">Başla</a>
+        <a class="dugme bos" href="giris.html?paket=profesyonel" style="text-align:center">Başla</a>
       </div>
     </div>
 
     <p class="altyazi" style="margin-top:26px">
-      <b>Her pakette rakam bellidir, sınırsız paket yoktur.</b> Bir sınırın %80'ine gelince
+      <b>Her pakette rakam bellidir, sınırsız paket yoktur.</b> Bir sınırın %80'ine ve %100'üne gelince
       sana e-posta atarız ve panelin en üstünde uyarı çıkar. Hangi sınırın ne kadar dolduğunu
       "Paketim" ekranında her an görürsün.
     </p>
@@ -1129,7 +1133,7 @@ footer a:hover{color:var(--murekkep)}
 
 <section>
   <div class="kap">
-    <span class="etiket">Sık sorulanlar</span>
+    <span class="etiket" id="sss">Sık sorulanlar</span>
     <h2>Merak edilenler</h2>
     <div style="margin-top:30px;max-width:860px">
       <details>
@@ -1170,7 +1174,7 @@ footer a:hover{color:var(--murekkep)}
       </details>
       <details>
         <summary>Fatura iptali nasıl çalışıyor?</summary>
-        <p>Gelişmiş ve Profesyonel pakette, şimdilik yalnız BIEN kullanan mağazalarda. İade gelen siparişin faturası panelde listelenir; onayladığında BIEN'de iptal edilir. Özellik kapalı doğar, açmak da kapatmak da senin elinde. Fatura <b>kesme</b> bu ürünün işi değil; panel yalnız "bugün kesilmesi gerekenler" listesini gösterir, kesmeyi sen kendi programında yaparsın.</p>
+        <p><b>Yakında geliyor, şu an çalışmıyor.</b> Geldiğinde Gelişmiş ve Profesyonel pakette olacak ve ilk olarak yalnız BIEN kullanan mağazalar için gelecek. İade gelen siparişin faturası panelde listelenecek; onayladığında BIEN'de iptal edilecek. Özellik kapalı doğacak, açmak da kapatmak da senin elinde olacak. Fatura <b>kesme</b> bu ürünün işi değil; panel yalnız "bugün kesilmesi gerekenler" listesini gösterir, kesmeyi sen kendi programında yaparsın.</p>
       </details>
       <details>
         <summary>Buybox takibi ve otomatik fiyat nasıl çalışıyor?</summary>
@@ -1178,7 +1182,19 @@ footer a:hover{color:var(--murekkep)}
       </details>
       <details>
         <summary>Paketimin bir sınırı dolarsa ne olur?</summary>
-        <p>%80'e gelince e-posta atarız ve panelin en üstünde uyarı çıkar. Dolduğunda ne olacağı sınıra göre değişir. Sipariş sınırı dolarsa yeni siparişler panele alınmaz; kâr, hakediş ve stok rakamların hatalı olur. Soru taslağı hakkın biterse yeni sorular yine listelenir ama hazır cevap gelmez, cevabı sen yazarsın. Yorum analizi hakkın biterse yeni yorumlar özetlenmez. Buybox takibinde sınırın üstündeki ürünler takip edilmez. Aylık sınırlar ay başında yenilenir, üst pakete geçince hemen büyür. Aşan kullanım için ayrıca para istemiyoruz. Ayda 30.000 siparişin üstündeysen Profesyonel'in sınırı sana dar gelir; Kurumsal paket için <a class="epostabag" href="mailto:destek@stokvin.com">destek@stokvin.com</a> adresine yaz, fiyatı birlikte belirleriz.</p>
+        <p>%80'e ve %100'e gelince e-posta atarız ve panelin en üstünde uyarı çıkar. Dolduğunda ne olacağı sınıra göre değişir. Sipariş sınırı dolarsa yeni siparişler panele alınmaz; kâr, hakediş ve stok rakamların hatalı olur. Soru taslağı hakkın biterse yeni sorular yine listelenir ama hazır cevap gelmez, cevabı sen yazarsın. Yorum analizi hakkın biterse yeni yorumlar özetlenmez. Buybox takibinde sınırın üstündeki ürünler takip edilmez. Aylık sınırlar ay başında yenilenir, üst pakete geçince hemen büyür. Aşan kullanım için ayrıca para istemiyoruz. Ayda 30.000 siparişin üstündeysen Profesyonel'in sınırı sana dar gelir; Kurumsal paket için <a class="epostabag" href="mailto:destek@stokvin.com">destek@stokvin.com</a> adresine yaz, fiyatı birlikte belirleriz.</p>
+      </details>
+      <details>
+        <summary>Destek nasıl alırım?</summary>
+        <p>E-posta: <a class="epostabag" href="mailto:destek@stokvin.com">destek@stokvin.com</a>. WhatsApp: <a href="https://wa.me/905519672827" rel="noopener">0551 967 28 27</a>. Yazılı mesajlara en geç 2 iş günü içinde cevap veririz. Ayrıntılar <a href="iletisim.html">İletişim</a> sayfasında.</p>
+      </details>
+      <details>
+        <summary>Aboneliği nasıl iptal ederim?</summary>
+        <p>İptal için destek@stokvin.com adresine bir e-posta yazman yeterli; telefon etmen ya da sebep açıklaman gerekmez. İptalini en geç 1 iş günü içinde yazılı olarak teyit ederiz. İptal edince ödediğin dönemin sonuna kadar panel açık kalır; ödenen dönem iade edilmez. Koşullar <a href="iptal-iade.html">İptal ve iade</a> sayfasında.</p>
+      </details>
+      <details>
+        <summary>API anahtarını nereden alırım?</summary>
+        <p>Trendyol satıcı panelinde entegrasyon bilgilerinin bulunduğu ekrandan API anahtarını, API gizli anahtarını ve satıcı numaranı alırsın; hesap açıldıktan sonra bunları panelin içinden bağlarsın. Ekran adları Trendyol tarafında değişebilir; bulamazsan destek@stokvin.com adresine yaz, birlikte bakalım. Anahtarı Trendyol panelinden yenilediğin an erişimimiz biter.</p>
       </details>
       <details>
         <summary>Verilerimi siz görüyor musunuz?</summary>
@@ -1199,6 +1215,7 @@ footer a:hover{color:var(--murekkep)}
       <a class="dugme dolu" href="giris.html">Mağazanı bağla</a>
       <a class="dugme bos" href="#fiyat">Fiyatlara bak</a>
     </div>
+    <p class="altyazi" style="margin-top:22px">Sorun mu var? <a href="https://wa.me/905519672827" rel="noopener">WhatsApp: 0551 967 28 27</a> ya da <a class="epostabag" href="mailto:destek@stokvin.com">destek@stokvin.com</a>.</p>
   </div>
 </section>
 
@@ -1223,19 +1240,17 @@ footer a:hover{color:var(--murekkep)}
           Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
           kendi ihtiyacından çıktı.
         </p>
-        <p class="tanitimcumle">
-          STOKVIN'i Emine Erden şahıs işletmesi (Kayseri) işletiyor.<br>
-          Destek: <a class="epostabag" href="mailto:destek@stokvin.com">destek@stokvin.com</a>
-        </p>
+        <p class="tanitimcumle">STOKVIN'i Emine Erden şahıs işletmesi işletiyor.</p>
       </div>
       <div>
         <h4>Panel</h4>
         <ul>
+          <li><a href="#">Ana sayfa</a></li>
           <li><a href="#fark">Farkı ne?</a></li>
           <li><a href="#yontem">Nasıl hesaplıyor?</a></li>
           <li><a href="#eklenti">Chrome eklentisi</a></li>
-          <li><a href="#kurulum">Kurulum</a></li>
           <li><a href="#fiyat">Fiyat</a></li>
+          <li><a href="#sss">Sık sorulanlar</a></li>
           <li><a href="giris.html">Giriş</a></li>
         </ul>
       </div>
@@ -1243,16 +1258,25 @@ footer a:hover{color:var(--murekkep)}
         <h4>Yasal</h4>
         <ul>
           <li><a href="gizlilik.html">Gizlilik politikası</a></li>
-          <li><a href="kullanim-kosullari.html">Kullanım koşulları</a></li>
-          <li><a href="on-bilgilendirme.html">Ön bilgilendirme formu</a></li>
-          <li><a href="mesafeli-satis.html">Mesafeli satış sözleşmesi</a></li>
+          <li><a href="kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a></li>
+          <li><a href="on-bilgilendirme.html">Satın Almadan Önce: Özet</a></li>
           <li><a href="iptal-iade.html">İptal ve iade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <ul>
+          <li><a href="iletisim.html">İletişim bilgileri</a></li>
+          <li><a href="mailto:destek@stokvin.com">destek@stokvin.com</a></li>
+          <li><a href="https://wa.me/905519672827" rel="noopener">WhatsApp: 0551 967 28 27</a></li>
+          <li><a href="https://www.instagram.com/stokvin_/" rel="noopener">Instagram: @stokvin_</a></li>
         </ul>
       </div>
     </div>
     <div class="altson">
       <span>© 2026 STOKVIN</span>
       <span>Trendyol, Trendyol'un tescilli markasıdır. STOKVIN bağımsız bir üründür, Trendyol ile bir bağı yoktur.</span>
+      <span>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</span>
     </div>
   </div>
 </footer>

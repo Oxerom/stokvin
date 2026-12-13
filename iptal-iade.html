@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>İptal ve İade Koşulları — STOKVIN</title>
 <meta name="description" content="STOKVIN aboneliğini nasıl iptal edersiniz, ne zaman para iadesi alırsınız, iptalden sonra verilerinize ve Trendyol anahtarınıza ne olur.">
-<meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%230D3B66' stroke-linecap='butt'%3E%3Crect x='5.5' y='5.5' width='53' height='53' rx='12.5' stroke-width='7'/%3E%3Cg transform='translate(15.5,10) scale(0.61111)' stroke-width='13'%3E%3Cpath d='M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{
@@ -79,17 +78,6 @@ nav a:hover{color:var(--murekkep)}
 
 .yasal{max-width:820px;margin:0 auto;padding:0 24px}
 .bas{padding:56px 0 8px}
-.taslakkutu{
-  border:2px dashed var(--uyari);border-radius:12px;padding:18px 22px;margin:26px 0 0;
-  background:color-mix(in srgb,var(--uyari) 9%,transparent);font-size:15px;color:var(--yazi);
-}
-.taslakkutu strong{color:var(--uyari)}
-.taslakkutu p+p{margin-top:9px}
-.doldur{
-  display:inline-block;padding:2px 10px;border-radius:6px;
-  border:1.5px dashed var(--uyari);background:color-mix(in srgb,var(--uyari) 15%,transparent);
-  color:var(--uyari);font-weight:700;font-size:14.5px;line-height:1.5;
-}
 .ozet{
   background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;
   padding:24px 26px;margin-top:30px;
@@ -131,11 +119,6 @@ th{
 }
 td{padding:12px 14px;border-bottom:1px solid var(--cizgi);color:var(--soluk);vertical-align:top}
 td b{color:var(--yazi)}
-.soru{
-  border-inline-start:3px solid var(--uyari);padding:2px 0 2px 16px;margin:16px 0;
-  font-size:15.5px;color:var(--yazi);
-}
-.soru b{color:var(--uyari)}
 .onemli{
   background:var(--kart);border:1px solid var(--cizgi);border-inline-start:4px solid var(--murekkep);
   border-radius:12px;padding:20px 24px;margin:18px 0;
@@ -165,6 +148,14 @@ footer a:hover{color:var(--murekkep)}
   font-size:13px;color:var(--soluk);
 }
 .tanitimcumle{color:var(--soluk);max-width:44ch;margin-top:14px}
+
+/* ortak alt bilgi */
+.altizgara{grid-template-columns:1.5fr 1fr 1.2fr 1.2fr}
+@media (max-width:900px){.altizgara{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.altizgara{grid-template-columns:1fr}}
+footer li{margin-bottom:0}
+footer li a{display:inline-block;padding:7px 0;min-height:24px}
+.altson span{display:block}
 </style>
 </head>
 <body>
@@ -188,21 +179,13 @@ footer a:hover{color:var(--murekkep)}
     <nav>
       <a class="gizlekucuk" href="index.html">Ana sayfa</a>
       <a class="gizlekucuk" href="gizlilik.html">Gizlilik</a>
-      <a class="gizlekucuk" href="mesafeli-satis.html">Mesafeli satış</a>
+      <a class="gizlekucuk" href="iletisim.html">İletişim</a>
       <a class="dugme bos" href="giris.html">Giriş</a>
     </nav>
   </div>
 </header>
 
 <main class="yasal">
-
-  <div class="taslakkutu" style="margin-top:26px">
-    <strong>TASLAK — YAYINA ALINMADAN ÖNCE DOLDURULACAK VE AVUKATA OKUTULACAK.</strong>
-    <p>Bu metin bir yapay zekâ tarafından yazılmıştır. <b>Avukat kontrolünden geçmemiştir.</b>
-    Tek kuruş tahsilat yapılmadan önce bir avukatın okuması gerekir.</p>
-    <p>Sayfada <span class="doldur">[DOLDURULACAK: …]</span> şeklinde işaretlenmiş her kutu
-    gerçek bir bilgiyle değiştirilmelidir. Bir tanesi bile boş kaldıysa bu sayfa yayına alınmaz.</p>
-  </div>
 
   <div class="bas">
     <span class="etiket">Yasal</span>
@@ -211,20 +194,19 @@ footer a:hover{color:var(--murekkep)}
       Aboneliğinizi nasıl iptal edersiniz, hangi durumda paranız iade edilir, iptalden sonra
       verilerinize ve Trendyol anahtarınıza ne olur — hepsi bu sayfada.
     </p>
-    <p class="tarih">Yürürlük tarihi: <span class="doldur">11.09.2026</span>
-      &nbsp;·&nbsp; Son güncelleme: <span class="doldur">01.10.2026</span></p>
+    <p class="tarih">Son güncelleme: 13.12.2026</p>
   </div>
 
   <div class="ozet">
     <h2>Kısaca ne diyor?</h2>
     <ul>
-      <li>Aboneliği <b>istediğiniz an, panelden tek tıkla</b> iptal edebilirsiniz. Telefon
-        etmenize, yalvarmanıza gerek yok.</li>
+      <li>Aboneliği <b>istediğiniz an</b> iptal edebilirsiniz. Kayıtlı e-posta adresinizden bir
+        mesaj yeterlidir.</li>
       <li>İptal edince <b>ödediğiniz dönemin sonuna kadar</b> panel açık kalır.</li>
-      <li><b>İlk 14 gün içinde</b> memnun kalmazsanız ilk dönem ücretinizin tamamını iade
-        ederiz.</li>
-      <li>İptalden sonra <b>Trendyol anahtarınız silinir</b> ve verileriniz belirtilen süre
-        içinde silinir.</li>
+      <li>Ödediğiniz dönemin ücreti <b>iade edilmez.</b> Ücretli pakete geçmeden önce paneli
+        <b>30 gün ücretsiz</b> deneyebilirsiniz.</li>
+      <li>İptalden sonra Trendyol anahtarınızı ve verilerinizi <b>en geç 30 gün içinde</b>
+        sileriz.</li>
       <li>Biz hizmeti kapatırsak, <b>kullanmadığınız günlerin parasını iade ederiz.</b></li>
     </ul>
   </div>
@@ -236,7 +218,7 @@ footer a:hover{color:var(--murekkep)}
       <li><a href="#m2">İptal edince ne oluyor?</a></li>
       <li><a href="#m3">Para iadesi hangi hâlde yapılır?</a></li>
       <li><a href="#m4">İade nasıl ve ne zaman ödenir?</a></li>
-      <li><a href="#m5">Deneme süresi</a></li>
+      <li><a href="#m5">Ücretsiz paket</a></li>
       <li><a href="#m6">Verilerinize ve Trendyol anahtarınıza ne olur?</a></li>
       <li><a href="#m7">Hizmeti biz durdurursak</a></li>
       <li><a href="#m8">Fiyat değişirse</a></li>
@@ -250,40 +232,21 @@ footer a:hover{color:var(--murekkep)}
     <div class="adim">
       <div class="adimno">1</div>
       <div>
-        <h3>Panelden</h3>
-        <p>Hesap ayarlarınızdaki <b>"Aboneliği iptal et"</b> düğmesine basarsınız. Sebep
-          yazmanız istenmez, onay için aramayız, "bir daha düşünün" ekranıyla
-          uğraştırmayız.</p>
-      </div>
-    </div>
-    <div class="adim">
-      <div class="adimno">2</div>
-      <div>
-        <h3>Veya e-posta ile</h3>
+        <h3>E-posta ile</h3>
         <p>Kayıtlı e-posta adresinizden
-          <span class="doldur">destek@stokvin.com</span>
+          destek@stokvin.com
           adresine yazarsınız. İptali <b>en geç 1 iş günü içinde</b> işleriz ve size yazılı
-          teyit göndeririz.</p>
+          teyit göndeririz. İptal için telefon etmeniz ya da sebep açıklamanız gerekmez.</p>
       </div>
     </div>
-    <p>İptal, bir sonraki otomatik tahsilattan <b>en az 24 saat önce</b> yapılırsa o dönemin
+    <p>İptal, bir sonraki otomatik tahsilattan <b>en az 1 iş günü önce</b> bize ulaşırsa o dönemin
       ücreti çekilmez.</p>
 
     <div class="onemli">
-      <h3>İptali zorlaştırmamız yasak</h3>
-      <p>Abonelik Sözleşmeleri Yönetmeliği, sağlayıcının <b>aboneliği kurmaktan daha ağır
-        koşullar içeren</b> veya feshi zorlaştıran bir iptal yöntemi belirlemesini yasaklar.
-        Üyeliği internet sitesinden bir formla açtığınıza göre, kapatmanın da o kadar kolay
-        olması gerekir.</p>
-      <p>Aynı Yönetmelik, fesih talebinin bize ulaştığı tarihten itibaren <b>en geç 7 gün
-        içinde</b> yerine getirilmesini şart koşar. Bu süre içinde iptal işlenmezse,
-        hizmeti kullanmaya devam etmiş olsanız bile sizden ücret talep edilemez.</p>
-    </div>
-
-    <div class="soru">
-      <b>Dürüst uyarı:</b> Panelden tek tıkla iptal özelliği <b>henüz yazılmadı.</b>
-      Yayına alınmadan önce <b>yapılmak zorunda</b> — yukarıdaki kural yüzünden "sadece
-      e-posta ile iptal" seçeneğine geri çekilmek güvenli bir çözüm değildir.
+      <h3>İptali zorlaştırmayız</h3>
+      <p>Aboneliği kurmak bir form kadar kolaysa, kapatmak da bir e-posta kadar kolay olmalı.
+        İptal talebiniz ele geçtiği an işleme alınır; teyit gelene kadar ücret çekilmesini
+        engellemek için talebinizin tarihi esas alınır.</p>
     </div>
   </section>
 
@@ -295,7 +258,7 @@ footer a:hover{color:var(--murekkep)}
       <li>Kalan günler için ayrıca para iadesi yapılmaz — çünkü o günleri kullanmaya devam
         edersiniz.</li>
       <li>Fikrinizi değiştirirseniz, dönem bittikten sonraki
-        <span class="doldur">30 gün</span> içinde (verileriniz silinmeden önce)
+        30 gün içinde (verileriniz silinmeden önce)
         aboneliği yeniden başlatabilirsiniz; her şey kaldığınız yerden devam eder.</li>
     </ul>
   </section>
@@ -304,12 +267,12 @@ footer a:hover{color:var(--murekkep)}
     <h2>3. Para iadesi hangi hâlde yapılır?</h2>
 
     <div class="onemli">
-      <h3>İlk 14 gün — koşulsuz iade</h3>
-      <p>İlk aboneliğinizin başladığı tarihten itibaren <b>14 gün içinde</b> memnun kalmazsanız,
-        sebep sormadan <b>ödediğiniz ilk dönem ücretinin tamamını</b> iade ederiz.</p>
-      <p>Bu hakkı kendi irademizle veriyoruz. Ticari alımlarda tüketici kanunundaki cayma
-        hakkı uygulanmayabilir; buna rağmen ilk ayda parasını geri isteyen bir satıcıyla
-        tartışmak istemiyoruz.</p>
+      <h3>Önce 30 gün ücretsiz deneyin</h3>
+      <p>Paneli ödeme yapmadan, kart bilgisi vermeden <b>30 gün</b> kullanabilirsiniz. Ücretli
+        pakete bu süreyi gördükten sonra geçersiniz.</p>
+      <p>Bu yüzden ödenen dönemin ücreti, aşağıdaki tabloda yazan hâller dışında iade edilmez.
+        Hizmeti ticari amaçla aldığınız için tüketici mevzuatındaki cayma hakkı bu satışa
+        uygulanmaz.</p>
     </div>
 
     <h3>Diğer hâller</h3>
@@ -318,16 +281,12 @@ footer a:hover{color:var(--murekkep)}
         <thead><tr><th>Durum</th><th>İade</th></tr></thead>
         <tbody>
           <tr>
-            <td>İlk 14 gün içinde iptal</td>
-            <td><b>Tam iade</b></td>
-          </tr>
-          <tr>
-            <td>14. günden sonra, dönem ortasında iptal</td>
+            <td>Aylık ödemede dönem ortasında iptal</td>
             <td>İade yok; dönem sonuna kadar kullanırsınız</td>
           </tr>
           <tr>
             <td>Hizmet bizim kusurumuzla uzun süre çalışmadı</td>
-            <td><span class="doldur">24 saati aşan kesintide kesinti süresi kadar abonelik uzatması</span></td>
+            <td>24 saati aşan kesintide kesinti süresi kadar abonelik uzatması</td>
           </tr>
           <tr>
             <td>Yanlışlıkla ikinci kez tahsilat yapıldı</td>
@@ -342,8 +301,8 @@ footer a:hover{color:var(--murekkep)}
             <td>İade yapılmaz</td>
           </tr>
           <tr>
-            <td>Yıllık ödeme yapılmışsa dönem ortasında iptal</td>
-            <td><span class="doldur">İade yok; yıllık fiyat indirimli olduğu için dönem sonuna kadar kullanılır</span></td>
+            <td>Yıllık ödemede dönem ortasında iptal</td>
+            <td>İade yok; yıllık dönem sonuna kadar kullanılır</td>
           </tr>
         </tbody>
       </table>
@@ -367,7 +326,7 @@ footer a:hover{color:var(--murekkep)}
   </section>
 
   <section class="madde" id="m5">
-    <h2>5. Deneme süresi</h2>
+    <h2>5. Ücretsiz paket</h2>
     <p>Ücretsiz paket, hesabınızın açıldığı günden itibaren 30 gün kullanılır ve kart bilgisi istenmez. Süre dolunca panel kilitlenir; devam etmek için ücretli bir paket seçmeniz gerekir. Süre sonunda sizden otomatik ücret çekilmez.</p>
   </section>
 
@@ -380,12 +339,12 @@ footer a:hover{color:var(--murekkep)}
         <tbody>
           <tr>
             <td><b>Trendyol API anahtarınız</b></td>
-            <td><span class="doldur">30 gün</span> içinde sunucudan
-              tamamen silinir. Silindiğinde e-posta ile haber veririz.</td>
+            <td>En geç 30 gün içinde sunucudan
+              silinir. Silindiğinde e-posta ile haber veririz.</td>
           </tr>
           <tr>
             <td><b>Sipariş, ürün, hakediş verileriniz</b></td>
-            <td><span class="doldur">30 gün</span> içinde silinir.</td>
+            <td>En geç 30 gün içinde silinir.</td>
           </tr>
           <tr>
             <td><b>Girdiğiniz maliyet bilgileri</b></td>
@@ -394,15 +353,17 @@ footer a:hover{color:var(--murekkep)}
           <tr>
             <td><b>Fatura ve ödeme kayıtları</b></td>
             <td>Vergi mevzuatı gereği saklanır —
-              <span class="doldur">5 yıl</span></td>
+              5 yıl</td>
           </tr>
         </tbody>
       </table>
     </div>
     <p><b>Anahtarı beklemeden kendiniz de iptal edebilirsiniz.</b> Trendyol satıcı panelinizden
-      API anahtarını silmeniz yeterlidir; o anda bizim erişimimiz biter.</p>
-    <p>Verileriniz silinmeden önce dışa aktarma:
-      <span class="doldur">Aboneliğiniz bitmeden verilerinizi Excel olarak indirebilirsiniz.</span></p>
+      API anahtarını silmeniz yeterlidir; o anda bizim erişimimiz biter. İsterseniz destek@stokvin.com
+      adresine yazarak da silinmesini isteyebilirsiniz; en geç 1 iş günü içinde yazılı teyit veririz.</p>
+    <p>Bu 30 günlük silme şu an elle yürüttüğümüz bir işlemdir ve süre bizim taahhüdümüzdür.</p>
+    <p><b>Verilerinizi dışa aktarma:</b> Aboneliğiniz bitmeden verilerinizi panelden Excel dosyası
+      olarak indirebilirsiniz.</p>
   </section>
 
   <section class="madde" id="m7">
@@ -427,27 +388,26 @@ footer a:hover{color:var(--murekkep)}
   <section class="madde" id="m9">
     <h2>9. Ödeme alınamazsa</h2>
     <ul>
-      <li>Kartınızdan tahsilat yapılamazsa size e-posta göndeririz ve
-        <span class="doldur">3 gün</span> boyunca tekrar
-        deneriz.</li>
-      <li>Bu süre içinde panel açık kalır.</li>
-      <li>Ödeme yine alınamazsa hesap <b>askıya alınır</b> — kapatılmaz. Askı süresince
+      <li>Kartınızdan tahsilat yapılamazsa size e-posta göndeririz ve <b>3 gün</b> boyunca
+        yeniden deneriz.</li>
+      <li>Bu 3 gün içinde panel açık kalır.</li>
+      <li>Ödeme yine alınamazsa <b>4. gün hesap askıya alınır</b> — kapatılmaz. Askı süresince
         veriniz silinmez.</li>
-      <li>Askı <span class="doldur">30 gün</span> sürer. Bu sürede
-        ödeme yapılırsa hesap aynen açılır.</li>
+      <li>Askı <b>30 gün</b> sürer. Bu sürede ödeme yapılırsa hesap aynen açılır. 30 gün
+        sonunda ödeme yapılmamışsa hesap kapatılır ve madde 6'daki silme süreleri başlar.</li>
     </ul>
   </section>
 
   <section class="madde" id="m10">
     <h2>10. Şikâyetiniz varsa</h2>
-    <p>Önce doğrudan bize yazın; çoğu sorun aynı gün çözülür:
-      <span class="doldur">destek@stokvin.com</span></p>
-    <p>Çözemezsek başvurabileceğiniz merciler
-      <a href="mesafeli-satis.html#m10">Mesafeli Satış Sözleşmesi'nin 10. maddesinde</a>
+    <p>Önce doğrudan bize yazın: destek@stokvin.com ya da WhatsApp 0551 967 28 27. Mesajınıza
+      en geç 2 iş günü içinde cevap veririz. İletişim bilgilerimizin tamamı
+      <a href="iletisim.html">İletişim</a> sayfasındadır.</p>
+    <p>Çözemezsek hangi mahkemenin yetkili olduğu
+      <a href="kullanim-kosullari.html#m16">Kullanım Koşulları'nın 10. maddesinde</a>
       yazılıdır.</p>
-    <p>Bu sayfa, <a href="kullanim-kosullari.html">Kullanım Koşulları</a> ve
-      <a href="mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a> ile birlikte okunur.
-      Aralarında çelişki olursa <b>abone lehine olan hüküm uygulanır.</b></p>
+    <p>Bu sayfa, <a href="kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a>
+      ile birlikte okunur. Aralarında çelişki olursa <b>abone lehine olan hüküm uygulanır.</b></p>
   </section>
 
 </main>
@@ -471,6 +431,7 @@ footer a:hover{color:var(--murekkep)}
           Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
           kendi ihtiyacından çıktı.
         </p>
+        <p class="tanitimcumle">STOKVIN'i Emine Erden şahıs işletmesi işletiyor.</p>
       </div>
       <div>
         <h4>Panel</h4>
@@ -480,6 +441,7 @@ footer a:hover{color:var(--murekkep)}
           <li><a href="index.html#yontem">Nasıl hesaplıyor?</a></li>
           <li><a href="index.html#eklenti">Chrome eklentisi</a></li>
           <li><a href="index.html#fiyat">Fiyat</a></li>
+          <li><a href="index.html#sss">Sık sorulanlar</a></li>
           <li><a href="giris.html">Giriş</a></li>
         </ul>
       </div>
@@ -487,16 +449,25 @@ footer a:hover{color:var(--murekkep)}
         <h4>Yasal</h4>
         <ul>
           <li><a href="gizlilik.html">Gizlilik politikası</a></li>
-          <li><a href="kullanim-kosullari.html">Kullanım koşulları</a></li>
-          <li><a href="on-bilgilendirme.html">Ön bilgilendirme formu</a></li>
-          <li><a href="mesafeli-satis.html">Mesafeli satış sözleşmesi</a></li>
+          <li><a href="kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a></li>
+          <li><a href="on-bilgilendirme.html">Satın Almadan Önce: Özet</a></li>
           <li><a href="iptal-iade.html">İptal ve iade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <ul>
+          <li><a href="iletisim.html">İletişim bilgileri</a></li>
+          <li><a href="mailto:destek@stokvin.com">destek@stokvin.com</a></li>
+          <li><a href="https://wa.me/905519672827" rel="noopener">WhatsApp: 0551 967 28 27</a></li>
+          <li><a href="https://www.instagram.com/stokvin_/" rel="noopener">Instagram: @stokvin_</a></li>
         </ul>
       </div>
     </div>
     <div class="altson">
       <span>© 2026 STOKVIN</span>
       <span>Trendyol, Trendyol'un tescilli markasıdır. STOKVIN bağımsız bir üründür, Trendyol ile bir bağı yoktur.</span>
+      <span>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</span>
     </div>
   </div>
 </footer>

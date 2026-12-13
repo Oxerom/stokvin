@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik Politikası ve KVKK Aydınlatma Metni — STOKVIN</title>
 <meta name="description" content="STOKVIN gizlilik politikası ve 6698 sayılı KVKK aydınlatma metni. Hangi bilgiyi topluyoruz, neden topluyoruz, ne kadar saklıyoruz, haklarınız neler.">
-<meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%230D3B66' stroke-linecap='butt'%3E%3Crect x='5.5' y='5.5' width='53' height='53' rx='12.5' stroke-width='7'/%3E%3Cg transform='translate(15.5,10) scale(0.61111)' stroke-width='13'%3E%3Cpath d='M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{
@@ -80,17 +79,6 @@ nav a:hover{color:var(--murekkep)}
 /* --- yasal sayfa düzeni --- */
 .yasal{max-width:820px;margin:0 auto;padding:0 24px}
 .bas{padding:56px 0 8px}
-.taslakkutu{
-  border:2px dashed var(--uyari);border-radius:12px;padding:18px 22px;margin:26px 0 0;
-  background:color-mix(in srgb,var(--uyari) 9%,transparent);font-size:15px;color:var(--yazi);
-}
-.taslakkutu strong{color:var(--uyari)}
-.taslakkutu p+p{margin-top:9px}
-.doldur{
-  display:inline-block;padding:2px 10px;border-radius:6px;
-  border:1.5px dashed var(--uyari);background:color-mix(in srgb,var(--uyari) 15%,transparent);
-  color:var(--uyari);font-weight:700;font-size:14.5px;line-height:1.5;
-}
 .ozet{
   background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;
   padding:24px 26px;margin-top:30px;
@@ -138,11 +126,6 @@ td b{color:var(--yazi)}
 .kunye table{min-width:420px}
 .kunye td:first-child{white-space:nowrap;color:var(--yazi);font-weight:600;width:40%}
 .kunye tr:last-child td{border-bottom:0}
-.soru{
-  border-inline-start:3px solid var(--uyari);padding:2px 0 2px 16px;margin:16px 0;
-  font-size:15.5px;color:var(--yazi);
-}
-.soru b{color:var(--uyari)}
 .tarih{font-size:14px;color:var(--soluk);margin-top:18px}
 
 footer{border-top:1px solid var(--cizgi);padding:52px 0 34px;font-size:14.5px;margin-top:40px}
@@ -159,6 +142,14 @@ footer a:hover{color:var(--murekkep)}
   font-size:13px;color:var(--soluk);
 }
 .tanitimcumle{color:var(--soluk);max-width:44ch;margin-top:14px}
+
+/* ortak alt bilgi */
+.altizgara{grid-template-columns:1.5fr 1fr 1.2fr 1.2fr}
+@media (max-width:900px){.altizgara{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.altizgara{grid-template-columns:1fr}}
+footer li{margin-bottom:0}
+footer li a{display:inline-block;padding:7px 0;min-height:24px}
+.altson span{display:block}
 </style>
 </head>
 <body>
@@ -182,21 +173,13 @@ footer a:hover{color:var(--murekkep)}
     <nav>
       <a class="gizlekucuk" href="index.html">Ana sayfa</a>
       <a class="gizlekucuk" href="kullanim-kosullari.html">Kullanım koşulları</a>
-      <a class="gizlekucuk" href="mesafeli-satis.html">Mesafeli satış</a>
+      <a class="gizlekucuk" href="iletisim.html">İletişim</a>
       <a class="dugme bos" href="giris.html">Giriş</a>
     </nav>
   </div>
 </header>
 
 <main class="yasal">
-
-  <div class="taslakkutu" style="margin-top:26px">
-    <strong>TASLAK — YAYINA ALINMADAN ÖNCE DOLDURULACAK VE AVUKATA OKUTULACAK.</strong>
-    <p>Bu metin bir yapay zekâ tarafından yazılmıştır. <b>Avukat veya mali müşavir kontrolünden
-    geçmemiştir.</b> Tek kuruş tahsilat yapılmadan önce bir avukatın okuması gerekir.</p>
-    <p>Sayfada <span class="doldur">[DOLDURULACAK: …]</span> şeklinde işaretlenmiş her kutu
-    gerçek bir bilgiyle değiştirilmelidir. Bir tanesi bile boş kaldıysa bu sayfa yayına alınmaz.</p>
-  </div>
 
   <div class="bas">
     <span class="etiket">Yasal</span>
@@ -207,8 +190,7 @@ footer a:hover{color:var(--murekkep)}
       Kişisel Verilerin Korunması Kanunu'nun 10. maddesi gereği yapılan aydınlatma da bu
       metindir.
     </p>
-    <p class="tarih">Yürürlük tarihi: <span class="doldur">11.09.2026</span>
-      &nbsp;·&nbsp; Son güncelleme: <span class="doldur">15.10.2026</span></p>
+    <p class="tarih">Son güncelleme: 13.12.2026</p>
   </div>
 
   <div class="ozet">
@@ -225,8 +207,8 @@ footer a:hover{color:var(--murekkep)}
         fiyat güncelleme. İkisi de kapalı gelir. Stoğunuza hiçbir ayarla dokunmayız, ürün
         göndermeyiz.</li>
       <li>Verinizi <b>satmayız, reklam için kullanmayız,</b> başka bir satıcıya göstermeyiz.</li>
-      <li>Aboneliğinizi bitirdiğinizde <b>API anahtarınız silinir</b> ve verileriniz aşağıda
-        yazan süre içinde silinir.</li>
+      <li>Aboneliğiniz bittiğinde API anahtarınızı ve verilerinizi <b>en geç 30 gün içinde</b>
+        sileriz. Bu süre elle yürüttüğümüz bir taahhüttür; ayrıntısı madde 3 ve 8'dedir.</li>
     </ul>
   </div>
 
@@ -248,7 +230,8 @@ footer a:hover{color:var(--murekkep)}
       <li><a href="#m13">KVKK'daki haklarınız</a></li>
       <li><a href="#m14">Bize nasıl başvurursunuz?</a></li>
       <li><a href="#m15">18 yaş altı</a></li>
-      <li><a href="#m16">Bu metin değişirse</a></li>
+      <li><a href="#m16">Size ilk kez biz yazdıysak</a></li>
+      <li><a href="#m17">Bu metin değişirse</a></li>
     </ol>
   </div>
 
@@ -260,24 +243,21 @@ footer a:hover{color:var(--murekkep)}
       <div class="kaydir">
         <table>
           <tbody>
-            <tr><td>Unvan</td><td><span class="doldur">Emine Erden (şahıs işletmesi)</span></td></tr>
-            <tr><td>Adres</td><td><span class="doldur">Melikgazi / Kayseri</span></td></tr>
-            <tr><td>Vergi dairesi ve numarası</td><td><span class="doldur">Erciyes Vergi Dairesi, VKN 8350995619</span></td></tr>
-            <tr><td>MERSİS numarası</td><td><span class="doldur">yok (şahıs işletmesi)</span></td></tr>
-            <tr><td>Telefon</td><td><span class="doldur">0551 482 32 23</span></td></tr>
-            <tr><td>E-posta</td><td><span class="doldur">destek@stokvin.com</span></td></tr>
-            <tr><td>KEP adresi</td><td><span class="doldur">yok</span></td></tr>
-            <tr><td>VERBİS kaydı</td><td><span class="doldur">Avukat onayı bekleniyor</span></td></tr>
+            <tr><td>Unvan</td><td>Emine Erden (şahıs işletmesi, esnaf); işletme adı: Stokvin</td></tr>
+            <tr><td>Adres</td><td>Hisarcık Mah. Zile Sok. No: 7A Melikgazi / Kayseri</td></tr>
+            <tr><td>Vergi dairesi ve numarası</td><td>Erciyes Vergi Dairesi, VKN 8350995619</td></tr>
+            <tr><td>MERSİS numarası</td><td>yok (şahıs işletmesi)</td></tr>
+            <tr><td>Telefon / WhatsApp</td><td>0551 967 28 27</td></tr>
+            <tr><td>E-posta</td><td>destek@stokvin.com</td></tr>
+            <tr><td>KEP adresi</td><td>emine.erden.2@hs01.kep.tr</td></tr>
+            <tr><td>VERBİS kaydı</td><td>Kayıt yükümlülüğü yok (madde 10)</td></tr>
           </tbody>
         </table>
       </div>
     </div>
-    <div class="soru">
-      <b>Avukata sorulacak:</b> Bu iş için hangi tüzel kişilik kurulacak (şahıs firması mı,
-      limited şirket mi) ve VERBİS'e kayıt zorunluluğu doğuyor mu? Başka bir şirketin
-      Trendyol API anahtarını ve ticari verisini saklamak, veri sorumlusu sicilinde kayıt
-      zorunluluğunu tetikleyebilir.
-    </div>
+    <p>Bu tablo, STOKVIN'e kayıt olan işletmeler için kendi bilgileriniz üzerinde veri
+      sorumlusu olduğumuz durumu anlatır. Müşterilerinizin siparişlerdeki verisinde ise rol
+      değişir; bkz. madde 4.</p>
   </section>
 
   <section class="madde" id="m2">
@@ -286,11 +266,11 @@ footer a:hover{color:var(--murekkep)}
     <h3>a) Hesap bilgileri</h3>
     <p>Kayıt olurken siz verirsiniz: ad soyad, e-posta adresi, telefon numarası, firma unvanı,
       vergi dairesi ve vergi numarası, fatura adresi, şifreniz. Şifreniz düz metin olarak
-      değil, geri döndürülemeyecek şekilde şifrelenmiş olarak saklanır — biz de göremeyiz.</p>
+      değil, geri döndürülemeyen bir yöntemle (argon2id) saklanır; biz de göremeyiz.</p>
 
     <h3>b) Ödeme bilgileri</h3>
     <p><b>Kredi kartı bilgileriniz bizde durmaz.</b> Ödeme,
-      <span class="doldur">PayTR</span>
+      PayTR
       üzerinden alınır; kart numaranız doğrudan o kuruluşa gider. Bizde sadece ödemenin
       tutarı, tarihi, sonucu ve fatura bilgileri kalır.</p>
 
@@ -298,20 +278,22 @@ footer a:hover{color:var(--murekkep)}
     <p>Verdiğiniz API anahtarıyla Trendyol'dan şunları okuruz: satıcı (cari) numaranız,
       siparişleriniz, ürün ve barkod listeniz, fiyatlarınız, komisyon oranlarınız, kargo
       kesintileriniz, hakediş ve ödeme dökümleriniz, iade ve tazmin kayıtlarınız, size gelen
-      <b>müşteri soruları</b>.</p>
+      <b>müşteri soruları</b>. Soru metni müşterinin yazdığı serbest metindir; içinde kişisel bilgi
+      bulunabilir (madde 4).</p>
 
-    <h3>ç) Fatura programı bilgileriniz (isteğe bağlı)</h3>
-    <p>Fatura iptali özelliğini açarsanız, fatura programınıza (BIEN) ait bağlantı
-      bilgilerinizi siz verirsiniz; Trendyol anahtarınızla aynı şekilde şifrelenmiş saklanır.
-      Özelliği açmazsanız bu bilgi hiç alınmaz.</p>
+    <h3>ç) Fatura programı (BIEN) bağlantısı — yakında</h3>
+    <p>BIEN fatura iptali özelliği <b>yakında</b> geliyor ve şu anda çalışmıyor. Çalışmaya
+      başladığında bağlantı bilgilerinizi bu metne işleyip sizi önceden bilgilendiririz. Bugün
+      bu amaçla sizden hiçbir bilgi alınmıyor.</p>
 
     <h3>d) Sizin girdiğiniz iş bilgileri</h3>
     <p>Ürün maliyetleriniz, desi bilgileriniz, hedef kâr marjınız gibi panele elinizle
       girdiğiniz veriler. Bunlar sizin ticari sırrınızdır; kimseyle paylaşılmaz.</p>
 
     <h3>e) Kullanım kayıtları</h3>
-    <p>IP adresiniz, giriş ve çıkış zamanlarınız, kullandığınız tarayıcı ve işletim sistemi
-      bilgisi, hata kayıtları. Bunlar güvenlik ve arıza tespiti içindir.</p>
+    <p>Sistem, olayları (giriş, çekim, hata gibi) kayıt altına alır. Bu kayıtlar yalnızca
+      önceden belirlenmiş alanları taşır; IP adresiniz ve tarayıcı bilginiz kaydedilmez. Olay
+      kayıtları 14 gün sonra silinir. Bunlar güvenlik ve arıza tespiti içindir.</p>
   </section>
 
   <section class="madde" id="m3">
@@ -338,27 +320,21 @@ footer a:hover{color:var(--murekkep)}
     <h3>Kim erişebilir</h3>
     <p>Anahtarınıza sadece hizmetin çalışması için gereken sunucu programı erişir. İnsan
       erişimi, sadece sizin bildirdiğiniz bir arızayı çözmek için ve
-      <span class="doldur">2 kişi (işletme sahibi Emine Erden ve yetkili Emre Erden)</span> ile
-      sınırlıdır. Bu erişimler kayıt altına alınır.</p>
+      2 kişi (işletme sahibi Emine Erden ve yetkili Emre Erden) ile
+      sınırlıdır.</p>
 
     <h3>İstediğiniz an iptal edebilirsiniz</h3>
-    <p>Anahtar sizindir. İki yolu var: (1) STOKVIN hesabınızın ayarlarından anahtarı silmek,
-      (2) Trendyol satıcı panelinizden anahtarı iptal etmek. İkisinden hangisini yaparsanız
-      yapın panel veri çekmeyi durdurur; mağazanızda başka hiçbir şey olmaz.</p>
+    <p>Anahtar sizindir. İki yolu var: (1) Trendyol satıcı panelinizden anahtarı iptal etmek,
+      (2) destek@stokvin.com adresine yazarak anahtarın silinmesini istemek; isteğinizi en geç
+      1 iş günü içinde yerine getirip yazılı teyit veririz. Hangisini yaparsanız yapın panel
+      veri çekmeyi durdurur; mağazanızda başka hiçbir şey olmaz.</p>
 
     <h3>Abonelik biterse ne olur</h3>
-    <p>Aboneliğiniz iptal edildiğinde veya sona erdiğinde API anahtarınız
-      <span class="doldur">30 gün</span> içinde
-      sunucudan <b>tamamen silinir.</b> Yedeklerdeki kopyalar da
-      <span class="doldur">30 gün</span>
-      içinde döngüden düşer.</p>
+    <p>Aboneliğiniz iptal edildiğinde veya sona erdiğinde API anahtarınızı ve verilerinizi
+      <b>en geç 30 gün içinde</b> sunucudan sileriz. Bu silme şu an otomatik bir sistemle değil,
+      bizim elle yürüttüğümüz bir işlemle yapılır ve süre bizim taahhüdümüzdür. Yedeklerdeki
+      kopyalar da aynı sürede döngüden düşer.</p>
 
-    <div class="soru">
-      <b>Dürüst uyarı — Emre'nin doldurması gereken kısım:</b> Yukarıda anlatılan şifreleme,
-      erişim kaydı ve otomatik silme <b>henüz kurulmuş değildir.</b> Bu maddeler ancak bunlar
-      gerçekten yapıldıktan sonra yayına alınabilir. Yazılıp yapılmaması, KVKK karşısında
-      yapmamaktan daha ağır bir durumdur.
-    </div>
   </section>
 
   <section class="madde" id="m4">
@@ -371,18 +347,13 @@ footer a:hover{color:var(--murekkep)}
       göstermek için işleriz; kendi amacımız için kullanmayız, başkasına aktarmayız,
       pazarlama yapmayız.</p>
     <p><b>Müşteri soruları:</b> Sorular uygulamasında müşterinizin soru metni, cevap
-      kurallarınızdan hangisinin uyduğunun seçilebilmesi için yapay zekâ sağlayıcısına (madde 6) iletilir. İletilmeden önce
-      müşteri adı, adresi ve telefonu ayıklanır; soru metninin kendisinde geçen bilgiler
-      teknik olarak ayıklanamayabilir. Cevap, siz onaylamadan müşterinize gitmez.</p>
-    <p>Panelin işi kâr hesabıdır. Bu yüzden müşteri adı, adresi ve telefonu
-      <b>hiç okunmaz ve saklanmaz.</b></p>
+      kurallarınızdan hangisinin uyduğunun seçilebilmesi için yapay zekâ sağlayıcısına (madde 6)
+      iletilir ve STOKVIN'de saklanır. Soru metni müşterinin yazdığı serbest metindir; içinde
+      ad, telefon gibi kişisel bilgi bulunabilir ve bunlar tamamen ayıklanamayabilir. Cevap, siz
+      onaylamadan müşterinize gitmez.</p>
+    <p>Panelin işi kâr hesabıdır. Bu yüzden sipariş kayıtlarındaki alıcı adı, adresi, telefonu
+      ve müşteri kimliği <b>diske hiç yazılmaz.</b> Yorum metinleri de saklanmaz.</p>
 
-    <div class="soru">
-      <b>Avukata sorulacak:</b> Satıcı ile aramızda ayrıca bir <b>veri işleyen sözleşmesi</b>
-      imzalanması gerekiyor mu, yoksa kullanım koşullarının içine yazılan bu madde yeterli
-      mi? KVKK'nın 12. maddesi veri sorumlusu ile veri işleyenin müşterek sorumluluğunu
-      düzenliyor; sözleşmenin ayrı olması genelde tavsiye ediliyor.
-    </div>
   </section>
 
   <section class="madde" id="m5">
@@ -417,7 +388,7 @@ footer a:hover{color:var(--murekkep)}
           </tr>
           <tr>
             <td><b>Güvenlik, kötüye kullanım tespiti</b></td>
-            <td>IP, giriş kayıtları, hata kayıtları</td>
+            <td>Olay ve hata kayıtları (IP ve tarayıcı bilgisi tutulmaz)</td>
             <td>Meşru menfaat (m. 5/2-f)</td>
           </tr>
           <tr>
@@ -440,45 +411,37 @@ footer a:hover{color:var(--murekkep)}
     </div>
     <p><b>Verinizi satmıyoruz.</b> Reklam ağlarına vermiyoruz. Başka bir satıcıya, rakibinize
       veya herhangi bir pazaryerine göstermiyoruz. Toplu istatistik çıkarırken bile
-      <span class="doldur">mağazanız ve ürünleriniz tanınamaz; yalnızca kimliksiz, toplu sayılar üretilir</span>.</p>
+      mağazanız ve ürünleriniz tanınamaz; yalnızca kimliksiz, toplu sayılar üretilir.</p>
   </section>
 
   <section class="madde" id="m6">
     <h2>6. Kimlerle paylaşıyoruz?</h2>
     <p>Verinizi sadece hizmetin çalışması için zorunlu olan taraflarla paylaşırız:</p>
     <ul>
-      <li><b>Sunucu / barındırma sağlayıcısı:</b>
-        <span class="doldur">[DOLDURULACAK: barındırma firması ve ülkesi — sunucu henüz alınmadı, son adımda alınacak; adaylar Turhost (İstanbul) ya da Hetzner (Almanya)]</span></li>
+      <li><b>Barındırma ve e-posta:</b> Turhost (Türkiye) — sunucumuz ve e-posta
+        gönderimi burada olacaktır. Bu hizmet henüz devreye alınmadı; alındığında bu madde
+        doğrulanıp güncellenecektir.</li>
       <li><b>Ödeme kuruluşu:</b>
-        <span class="doldur">PayTR</span> — sadece ödeme için gerekli bilgiler</li>
-      <li><b>E-posta gönderim servisi:</b>
-        <span class="doldur">[DOLDURULACAK: e-posta servisi — Resend kurulup doğrulanınca adı yazılacak]</span></li>
-      <li><b>Mali müşavir / muhasebe:</b> fatura ve tahsilat kayıtları</li>
-      <li><b>Yapay zekâ sağlayıcısı (Anthropic):</b> müşteri sorusuna uyan cevap kuralı
-        seçilirken ve rapor yorumu üretilirken <b>soru metni ve mağaza rakamları</b> işlenmek
-        üzere iletilir; müşteri adı, adresi ve telefonu iletilmeden önce ayıklanır</li>
-      <li><b>Fatura programınız (BIEN):</b> fatura iptali özelliğini siz açtıysanız, yalnız
-        onayladığınız iptal işlemi için kendi verdiğiniz BIEN hesap bilgileriyle bağlanılır</li>
-      <li><b>Yetkili kamu kurum ve kuruluşları:</b> kanunen istenmesi hâlinde, istenen kadarıyla</li>
+        PayTR (Türkiye) — sadece ödeme için gerekli bilgiler; kart bilgisi bizde tutulmaz</li>
+            <li><b>Mali müşavir / muhasebe:</b> fatura ve tahsilat kayıtları</li>
+      <li><b>Yapay zekâ sağlayıcısı (Anthropic, ABD):</b> müşteri sorusuna uyan cevap kuralı
+        seçilirken <b>yalnızca soru metni</b> işlenmek üzere iletilir. Soru metninde kişisel bilgi
+        bulunabilir (madde 4)</li>
+            <li><b>Yetkili kamu kurum ve kuruluşları:</b> kanunen istenmesi hâlinde, istenen kadarıyla</li>
     </ul>
     <p>Bunların dışında hiç kimseye vermeyiz.</p>
-    <div class="soru">
-      <b>Avukata sorulacak:</b> Yapay zekâ sağlayıcısının sunucuları yurt dışında — bu aktarım
-      için açık rıza mı, standart sözleşme mi izlenecek? Açık rıza metnine bu kalem eklenecek.
-    </div>
   </section>
 
   <section class="madde" id="m7">
     <h2>7. Yurt dışına aktarım</h2>
-    <p>Sunucumuz <span class="doldur">[DOLDURULACAK: sunucu ülkesi — sunucu henüz alınmadı; Türkiye seçilirse bu madde kısalır]</span> bulunmaktadır.</p>
-    <p>Sunucu Türkiye dışındaysa bu bir <b>yurt dışına veri aktarımıdır</b> ve KVKK'nın 9.
-      maddesine tabidir. Bu durumda ya sizden ayrıca açık rıza alınması ya da kanunda sayılan
-      güvencelerden birinin (standart sözleşme, taahhütname vb.) sağlanması gerekir.</p>
-    <div class="soru">
-      <b>Avukata sorulacak:</b> Sunucuyu Türkiye'de tutmak bu maddeyi tamamen ortadan kaldırır
-      mı? Yurt dışı sunucu tercih edilirse hangi güvence yolu izlenecek ve Kurul'a bildirim
-      gerekiyor mu?
-    </div>
+    <p>Sunucumuz ve e-posta altyapımız Türkiye'dedir (Turhost); ödeme kuruluşu PayTR de
+      Türkiye'dedir.</p>
+    <p><b>Yurt dışına aktarım şudur:</b> müşteri sorularına cevap kuralı seçilirken soru metni,
+      ABD'deki yapay zekâ sağlayıcısına (Anthropic) iletilir. Bu bir yurt dışına veri aktarımıdır
+      ve KVKK'nın 9. maddesine tabidir. Bu soru metnindeki kişisel veriler bakımından veri
+      sorumlusu siz olduğunuzdan, bu aktarımın sizin tarafınızdan da hukuka uygun
+      yürütülmesi gerekir; ayrıntı için Kullanım Koşulları'ndaki
+      <a href="kullanim-kosullari.html#ek-veri">Veri İşleme Eki</a>'ne bakın.</p>
   </section>
 
   <section class="madde" id="m8">
@@ -488,16 +451,16 @@ footer a:hover{color:var(--murekkep)}
         <thead><tr><th>Bilgi</th><th>Saklama süresi</th></tr></thead>
         <tbody>
           <tr><td>Trendyol API anahtarınız</td><td>Abonelik boyunca. İptalden sonra
-            <span class="doldur">30 gün</span> içinde silinir.</td></tr>
+            30 gün içinde silinir (elle yürütülen taahhüt).</td></tr>
           <tr><td>Sipariş, ürün, hakediş verileriniz</td><td>Abonelik boyunca. İptalden sonra
-            <span class="doldur">30 gün</span></td></tr>
+            en geç 30 gün içinde silinir</td></tr>
           <tr><td>Girdiğiniz maliyet bilgileri</td><td>Yukarıdaki ile aynı</td></tr>
           <tr><td>Fatura, ödeme ve muhasebe kayıtları</td><td>Vergi ve ticaret mevzuatının
             zorunlu tuttuğu süre —
-            <span class="doldur">5 yıl</span></td></tr>
-          <tr><td>Giriş ve güvenlik kayıtları</td><td><span class="doldur">1 yıl</span></td></tr>
-          <tr><td>Ücretsiz paketi kullanan mağazanın satıcı numarası</td><td>Aynı mağazanın ücretsiz paketi ikinci kez kullanmasını önlemek için hesabınız silinse de 1 yıl saklanır, sonra silinir.</td></tr>
-          <tr><td>Hesabınızı silmeniz hâlinde</td><td>Yasal saklama zorunluluğu olanlar ve ücretsiz paket kaydındaki satıcı numarası (1 yıl sonra silinir) dışındaki her şey silinir</td></tr>
+            5 yıl</td></tr>
+          <tr><td>Olay kayıtları</td><td>14 gün</td></tr>
+          <tr><td>Ücretsiz paketi kullanan mağazanın satıcı numarası</td><td>Aynı mağazanın ücretsiz paketi ikinci kez kullanmasını önlemek için hesabınız silinse de 365 gün saklanır, sonra silinir.</td></tr>
+          <tr><td>Hesabınızı silmeniz hâlinde</td><td>Yasal saklama zorunluluğu olanlar ve ücretsiz paket kaydındaki satıcı numarası (365 gün sonra silinir) dışındaki her şey silinir</td></tr>
         </tbody>
       </table>
     </div>
@@ -509,27 +472,25 @@ footer a:hover{color:var(--murekkep)}
     <p>Aldığımız teknik ve idari tedbirler:</p>
     <ul>
       <li>Site ile aranızdaki bütün trafik <b>şifreli bağlantı</b> (HTTPS) üzerinden akar.</li>
-      <li>Trendyol API anahtarları veritabanında <b>şifrelenmiş olarak</b> saklanır.</li>
-      <li>Şifreniz geri döndürülemez şekilde saklanır; kimse okuyamaz.</li>
-      <li>Her satıcının verisi <b>diğerlerinden ayrıdır;</b> bir satıcı başkasının verisini
+      <li>Trendyol API anahtarları veritabanında <b>şifrelenmiş olarak</b> saklanır (AES-GCM).</li>
+      <li>Şifreniz geri döndürülemez şekilde (argon2id) saklanır; kimse okuyamaz.</li>
+      <li>Her satıcının verisi <b>diğerlerinden ayrı tutulur;</b> bir satıcı başkasının verisini
         göremez.</li>
-      <li>Sunucuya erişim sınırlıdır ve kayıt altına alınır.</li>
-      <li>Düzenli yedek alınır; yedekler de şifrelidir.</li>
+      <li>Sunucuya erişim sınırlıdır.</li>
+      <li>Düzenli yedek alınır.</li>
+      <li>Verilerinizi istediğiniz an Excel dosyası olarak dışa aktarabilirsiniz.</li>
     </ul>
-    <div class="soru">
-      <b>Dürüst uyarı:</b> Bu listedeki maddelerin bir kısmı <b>henüz yazılmadı.</b> Sayfa
-      yayına alınmadan önce her satır ya gerçekten yapılmalı ya da listeden çıkarılmalıdır.
-      Hiçbir sistem "%100 güvenli" değildir ve biz de böyle bir söz vermiyoruz.
-    </div>
   </section>
 
   <section class="madde" id="m10">
     <h2>10. Veri ihlali olursa</h2>
     <p>Verilerinizin izinsiz ele geçirildiğini öğrenirsek:</p>
     <ul>
-      <li>Durumu <b>en kısa sürede ve en geç 72 saat içinde</b> Kişisel Verileri Koruma
-        Kurulu'na bildiririz.</li>
-      <li>Etkilenen kullanıcılara <b>doğrudan e-posta ile</b> haber veririz.</li>
+      <li>Kendi verileriniz bakımından durumu <b>en kısa sürede ve en geç 72 saat içinde</b>
+        Kişisel Verileri Koruma Kurulu'na bildiririz.</li>
+      <li>Etkilenen kullanıcılara <b>doğrudan e-posta ile</b> haber veririz. Müşterilerinizin
+        verisini işlediğimiz durumda (madde 4) ihlali size <b>48 saat içinde</b> bildiririz; Kurul'a
+        bildirim yükümlülüğü o veri için sizdedir.</li>
       <li>Etkilenen Trendyol API anahtarlarını <b>derhâl geçersiz kılar</b> ve yeniden
         oluşturmanızı isteriz.</li>
       <li>Ne olduğunu, hangi verinin etkilendiğini ve ne yaptığımızı açıkça yazarız.</li>
@@ -539,7 +500,7 @@ footer a:hover{color:var(--murekkep)}
       <p>Veri Sorumluları Sicili'ne (VERBİS) kayıt yükümlülüğü, yıllık çalışan sayısı
         <b>50'den az</b> ve yıllık mali bilanço toplamı <b>100 milyon TL'nin altında</b> olan,
         ana faaliyeti özel nitelikli kişisel veri işlemek olmayan veri sorumluları için
-        <b>aranmaz.</b> STOKVIN'in bu istisnaya girip girmediği avukat onayından sonra burada yazılacaktır.</p>
+        <b>aranmaz.</b> STOKVIN bu istisnaya girer; çalışan sayısı 50'nin çok altında, bilançosu 100 milyon TL'nin çok altındadır ve ana faaliyeti özel nitelikli veri işlemek değildir (Kurul kararı 2018/87). Bu nedenle VERBİS'e kayıt yükümlülüğümüz yoktur.</p>
       <p>Bu <b>sicilden</b> muafiyettir, <b>kanundan</b> değil. Aydınlatma yükümlülüğü, veri
         güvenliği tedbirleri ve yukarıdaki 72 saatlik bildirim yükümlülüğü aynen geçerlidir.</p>
     </div>
@@ -549,8 +510,7 @@ footer a:hover{color:var(--murekkep)}
     <h2>11. Çerezler</h2>
     <p>Sitede oturumunuzun açık kalmasını sağlayan <b>zorunlu çerez</b> kullanılır. Bu çerez
       olmadan giriş yapılamaz.</p>
-    <p>Ziyaretçi sayısı ölçen veya reklam amaçlı çerezler:
-      <span class="doldur">kullanılmaz</span></p>
+    <p>Ziyaretçi sayısı ölçen veya reklam amaçlı çerez kullanmayız.</p>
   </section>
 
   <section class="madde" id="m12">
@@ -590,12 +550,12 @@ footer a:hover{color:var(--murekkep)}
     <p>Yukarıdaki haklarınızı kullanmak için bize şu yollardan biriyle başvurabilirsiniz:</p>
     <ul>
       <li>Islak imzalı dilekçeyle, şahsen veya noter aracılığıyla:
-        <span class="doldur">Melikgazi / Kayseri</span></li>
+        Hisarcık Mah. Zile Sok. No: 7A Melikgazi / Kayseri</li>
       <li>Kayıtlı elektronik posta (KEP) ile:
-        <span class="doldur">yok</span></li>
+        emine.erden.2@hs01.kep.tr</li>
       <li>Güvenli elektronik imza veya mobil imza ile</li>
       <li>Sistemimizde kayıtlı e-posta adresinizden:
-        <span class="doldur">destek@stokvin.com</span></li>
+        destek@stokvin.com</li>
     </ul>
     <p>Başvurunuzu <b>en geç 30 gün içinde</b> sonuçlandırırız. İşlem ayrıca bir maliyet
       gerektirmiyorsa ücretsizdir.</p>
@@ -612,11 +572,20 @@ footer a:hover{color:var(--murekkep)}
   </section>
 
   <section class="madde" id="m16">
-    <h2>16. Bu metin değişirse</h2>
+    <h2>16. Size ilk kez biz yazdıysak</h2>
+    <p>Bir mağazanın herkese açık bilgisinden (örneğin ticari iletişim için bırakılan e-posta,
+      telefon ya da profil) size ilk mesajı biz yazarsak; bu mesajda kim olduğumuzu, neden
+      yazdığımızı ve bu bilgiyi nereden aldığımızı söyleriz. Başka mesaj almak istemediğinizi
+      yazmanız yeterlidir; sizi bir daha aramaz, yazmayız. Ticari elektronik ileti için ayrı
+      onayınız yoksa bu mesaj tanıtım değil, tek seferlik bir tanışma mesajıdır.</p>
+  </section>
+
+  <section class="madde" id="m17">
+    <h2>17. Bu metin değişirse</h2>
     <p>Bu metni değiştirebiliriz. Önemli bir değişiklik olursa, değişiklik yürürlüğe girmeden
       önce kayıtlı e-posta adresinize <b>haber veririz.</b> Sayfanın en üstünde her zaman son
       güncelleme tarihi yazar.</p>
-    <p>Soru için: <span class="doldur">destek@stokvin.com</span></p>
+    <p>Soru için: destek@stokvin.com</p>
   </section>
 
 </main>
@@ -640,6 +609,7 @@ footer a:hover{color:var(--murekkep)}
           Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
           kendi ihtiyacından çıktı.
         </p>
+        <p class="tanitimcumle">STOKVIN'i Emine Erden şahıs işletmesi işletiyor.</p>
       </div>
       <div>
         <h4>Panel</h4>
@@ -649,6 +619,7 @@ footer a:hover{color:var(--murekkep)}
           <li><a href="index.html#yontem">Nasıl hesaplıyor?</a></li>
           <li><a href="index.html#eklenti">Chrome eklentisi</a></li>
           <li><a href="index.html#fiyat">Fiyat</a></li>
+          <li><a href="index.html#sss">Sık sorulanlar</a></li>
           <li><a href="giris.html">Giriş</a></li>
         </ul>
       </div>
@@ -656,16 +627,25 @@ footer a:hover{color:var(--murekkep)}
         <h4>Yasal</h4>
         <ul>
           <li><a href="gizlilik.html">Gizlilik politikası</a></li>
-          <li><a href="kullanim-kosullari.html">Kullanım koşulları</a></li>
-          <li><a href="on-bilgilendirme.html">Ön bilgilendirme formu</a></li>
-          <li><a href="mesafeli-satis.html">Mesafeli satış sözleşmesi</a></li>
+          <li><a href="kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a></li>
+          <li><a href="on-bilgilendirme.html">Satın Almadan Önce: Özet</a></li>
           <li><a href="iptal-iade.html">İptal ve iade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <ul>
+          <li><a href="iletisim.html">İletişim bilgileri</a></li>
+          <li><a href="mailto:destek@stokvin.com">destek@stokvin.com</a></li>
+          <li><a href="https://wa.me/905519672827" rel="noopener">WhatsApp: 0551 967 28 27</a></li>
+          <li><a href="https://www.instagram.com/stokvin_/" rel="noopener">Instagram: @stokvin_</a></li>
         </ul>
       </div>
     </div>
     <div class="altson">
       <span>© 2026 STOKVIN</span>
       <span>Trendyol, Trendyol'un tescilli markasıdır. STOKVIN bağımsız bir üründür, Trendyol ile bir bağı yoktur.</span>
+      <span>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</span>
     </div>
   </div>
 </footer>

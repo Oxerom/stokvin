@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /giris.html
+
+Sitemap: https://stokvin.com/sitemap.xml

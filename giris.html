@@ -26,6 +26,7 @@
   --soluk:#5A6B7A;--cizgi:#DCE4EC;--kar:#2E8F65;--zarar:#C63A31;--uyari:#96610F;
 }
 *{box-sizing:border-box}
+a{color:var(--murekkep);text-underline-offset:2px}
 body{
   margin:0;min-height:100vh;background:var(--zemin);color:var(--yazi);
   font-family:system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -99,6 +100,23 @@ button.gonder{
 .notlar p:last-child{margin:0}
 .geri{margin-top:26px;font-size:14.5px}
 .geri a{color:var(--soluk)}
+
+/* ortak alt bilgi */
+.kap{max-width:1080px;margin:0 auto;padding:0 24px;width:100%}
+.altsayfa{width:100%;margin-top:48px}
+footer{border-top:1px solid var(--cizgi);padding:40px 0 30px;font-size:14.5px;width:100%}
+.altizgara{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1.2fr;gap:36px}
+@media (max-width:900px){.altizgara{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.altizgara{grid-template-columns:1fr}}
+footer h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk);margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li a{display:inline-block;padding:7px 0;min-height:24px}
+footer a{color:var(--soluk);text-decoration:none}
+footer a:hover{color:var(--murekkep)}
+footer .logo{margin-bottom:0}
+.tanitimcumle{color:var(--soluk);max-width:44ch;margin-top:14px}
+.altson{margin-top:34px;padding-top:20px;border-top:1px solid var(--cizgi);font-size:13px;color:var(--soluk)}
+.altson span{display:block}
 </style>
 </head>
 <body>
@@ -168,17 +186,15 @@ button.gonder{
   </form>
 
   <div class="sonuc" id="sonuc">
-    <strong>Bu sayfa henüz bağlı değil.</strong>
-    Form çalışıyor ama arkasında bir sistem yok; üyelik, ödeme ve satıcı verilerinin
-    birbirinden ayrılması daha kurulmadı. Hiçbir bilgi hiçbir yere gönderilmedi.
+    <strong>Panel henüz açılmadı.</strong>
+    Hiçbir bilgi gönderilmedi ve hiçbir yere kaydedilmedi.
   </div>
 
   <div class="notlar">
     <p>Trendyol anahtarın burada istenmez. Hesabın açıldıktan sonra panelin içinden bağlanır.</p>
     <p>Stoğuna dokunulmaz. Mağazana giden her işlem senin açtığın bir anahtara bağlı —
       otomatik fiyat güncelleme dâhil, hepsi kapalı gelir.</p>
-    <p>Ücretli plana geçmeden önce ayrıca <a href="on-bilgilendirme.html" target="_blank" rel="noopener">Ön Bilgilendirme
-      Formu</a> ve <a href="mesafeli-satis.html" target="_blank" rel="noopener">Mesafeli Satış Sözleşmesi</a> gösterilir.</p>
+    <p>Ücretli plana geçmeden önce ayrıca <a href="on-bilgilendirme.html" target="_blank" rel="noopener">Satın Almadan Önce: Özet</a> ve <a href="kullanim-kosullari.html" target="_blank" rel="noopener">Kullanım Koşulları ve Abonelik Sözleşmesi</a> gösterilir.</p>
   </div>
 </div>
 
@@ -274,6 +290,66 @@ button.gonder{
   });
 })();
 </script>
+
+<footer>
+  <div class="kap">
+    <div class="altizgara">
+      <div>
+        <a class="logo" href="index.html">
+          <svg viewBox="0 0 64 64" aria-label="STOKVIN">
+            <g fill="none" stroke="currentColor" stroke-linecap="butt">
+              <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
+              <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+                <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+              </g>
+            </g>
+          </svg>
+          <span class="logoyazi">STOKVIN</span>
+        </a>
+        <p class="tanitimcumle">
+          Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
+          kendi ihtiyacından çıktı.
+        </p>
+        <p class="tanitimcumle">STOKVIN'i Emine Erden şahıs işletmesi işletiyor.</p>
+      </div>
+      <div>
+        <h4>Panel</h4>
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="index.html#fark">Farkı ne?</a></li>
+          <li><a href="index.html#yontem">Nasıl hesaplıyor?</a></li>
+          <li><a href="index.html#eklenti">Chrome eklentisi</a></li>
+          <li><a href="index.html#fiyat">Fiyat</a></li>
+          <li><a href="index.html#sss">Sık sorulanlar</a></li>
+          <li><a href="giris.html">Giriş</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Yasal</h4>
+        <ul>
+          <li><a href="gizlilik.html">Gizlilik politikası</a></li>
+          <li><a href="kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a></li>
+          <li><a href="on-bilgilendirme.html">Satın Almadan Önce: Özet</a></li>
+          <li><a href="iptal-iade.html">İptal ve iade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <ul>
+          <li><a href="iletisim.html">İletişim bilgileri</a></li>
+          <li><a href="mailto:destek@stokvin.com">destek@stokvin.com</a></li>
+          <li><a href="https://wa.me/905519672827" rel="noopener">WhatsApp: 0551 967 28 27</a></li>
+          <li><a href="https://www.instagram.com/stokvin_/" rel="noopener">Instagram: @stokvin_</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="altson">
+      <span>© 2026 STOKVIN</span>
+      <span>Trendyol, Trendyol'un tescilli markasıdır. STOKVIN bağımsız bir üründür, Trendyol ile bir bağı yoktur.</span>
+      <span>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</span>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfa bulunamadı — STOKVIN</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%230D3B66' stroke-linecap='butt'%3E%3Crect x='5.5' y='5.5' width='53' height='53' rx='12.5' stroke-width='7'/%3E%3Cg transform='translate(15.5,10) scale(0.61111)' stroke-width='13'%3E%3Cpath d='M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{
+  --murekkep:#0D3B66;
+  --zemin:#F7F9FB;
+  --kart:#FFFFFF;
+  --yazi:#12222F;
+  --soluk:#5A6B7A;
+  --cizgi:#DCE4EC;
+  --kar:#2E8F65;
+  --zarar:#C63A31;
+  --uyari:#96610F;
+  --olcu:1120px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --murekkep:#E8EEF4;--zemin:#0A1A2A;--kart:#10263A;--yazi:#E8EEF4;
+    --soluk:#9DB0C0;--cizgi:#1E3B54;--kar:#4FC492;--zarar:#F0716A;--uyari:#E0A54A;
+  }
+}
+:root[data-theme="dark"]{
+  --murekkep:#E8EEF4;--zemin:#0A1A2A;--kart:#10263A;--yazi:#E8EEF4;
+  --soluk:#9DB0C0;--cizgi:#1E3B54;--kar:#4FC492;--zarar:#F0716A;--uyari:#E0A54A;
+}
+:root[data-theme="light"]{
+  --murekkep:#0D3B66;--zemin:#F7F9FB;--kart:#FFFFFF;--yazi:#12222F;
+  --soluk:#5A6B7A;--cizgi:#DCE4EC;--kar:#2E8F65;--zarar:#C63A31;--uyari:#96610F;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--zemin);color:var(--yazi);
+  font-family:system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.kap{max-width:var(--olcu);margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.25;margin:0;letter-spacing:-.02em;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,42px)}
+h2{font-size:clamp(21px,2.6vw,26px)}
+h3{font-size:18px}
+p{margin:0}
+a{color:inherit}
+
+header{
+  position:sticky;top:0;z-index:50;background:var(--zemin);
+  border-bottom:1px solid var(--cizgi);
+}
+.ustsatir{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0}
+.logo svg{display:block;height:30px;width:auto;color:var(--murekkep)}
+.logoyazi{font-weight:700;font-size:18px;letter-spacing:.06em;display:block}
+.logoalt{font-size:11px;color:var(--soluk);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:-3px}
+nav{margin-inline-start:auto;display:flex;align-items:center;gap:24px}
+nav a{color:var(--soluk);text-decoration:none;font-size:15px;white-space:nowrap}
+nav a:hover{color:var(--murekkep)}
+.dugme{
+  display:inline-block;padding:11px 22px;border-radius:10px;text-decoration:none;
+  font-weight:600;font-size:15px;border:1.5px solid var(--murekkep);white-space:nowrap;
+}
+.dolu{background:var(--murekkep);color:var(--zemin)}
+.bos{background:transparent;color:var(--murekkep)}
+@media (max-width:900px){nav .gizlekucuk{display:none}}
+
+.etiket{
+  display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--soluk);margin-bottom:14px;font-weight:600;
+}
+.altyazi{color:var(--soluk);margin-top:16px;max-width:70ch;font-size:17px}
+
+/* --- yasal sayfa düzeni --- */
+.yasal{max-width:820px;margin:0 auto;padding:0 24px}
+.bas{padding:56px 0 8px}
+.ozet{
+  background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;
+  padding:24px 26px;margin-top:30px;
+}
+.ozet h2{font-size:19px;margin-bottom:12px}
+.ozet ul{margin:0;padding-inline-start:20px;color:var(--soluk);font-size:15.5px}
+.ozet li{margin-bottom:8px}
+.ozet li b{color:var(--yazi)}
+.icindekiler{
+  background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;
+  padding:22px 26px;margin-top:20px;
+}
+.icindekiler h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk);margin-bottom:12px}
+.icindekiler ol{margin:0;padding-inline-start:22px;font-size:15.5px;column-width:250px;column-gap:32px}
+.icindekiler li{margin-bottom:7px;break-inside:avoid}
+.icindekiler a{color:var(--soluk);text-decoration:none}
+.icindekiler a:hover{color:var(--murekkep)}
+
+.madde{padding:34px 0;border-top:1px solid var(--cizgi)}
+.madde h2{margin-bottom:14px}
+.madde h3{margin:22px 0 9px}
+.madde p{color:var(--soluk);font-size:16px;margin-bottom:13px;max-width:74ch}
+.madde p b,.madde li b,.madde p strong,.madde li strong{color:var(--yazi)}
+.madde ul,.madde ol{color:var(--soluk);font-size:16px;padding-inline-start:22px;margin:0 0 14px;max-width:74ch}
+.madde li{margin-bottom:9px}
+.madde table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}
+.kaydir{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px}
+@media (max-width:760px){
+  .kaydir{box-shadow:inset -28px 0 22px -22px rgba(0,0,0,.28)}
+  .kaydir::after{
+    content:"→ Kaydırarak devamını gör";display:block;position:sticky;inset-inline-start:0;
+    width:max-content;font-size:12.5px;color:var(--soluk);padding:8px 0 2px;
+  }
+}
+th{
+  text-align:start;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--soluk);font-weight:600;padding:12px 14px;border-top:1px solid var(--cizgi);
+  border-bottom:1px solid var(--cizgi);
+}
+td{padding:12px 14px;border-bottom:1px solid var(--cizgi);color:var(--soluk);vertical-align:top}
+td b{color:var(--yazi)}
+.kunye{
+  background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;margin-bottom:16px;
+}
+.kunye table{min-width:420px}
+.kunye td:first-child{white-space:nowrap;color:var(--yazi);font-weight:600;width:40%}
+.kunye tr:last-child td{border-bottom:0}
+.tarih{font-size:14px;color:var(--soluk);margin-top:18px}
+
+footer{border-top:1px solid var(--cizgi);padding:52px 0 34px;font-size:14.5px;margin-top:40px}
+.altizgara{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px}
+@media (max-width:760px){.altizgara{grid-template-columns:1fr}}
+footer h4{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk);margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:9px}
+footer a{color:var(--soluk);text-decoration:none}
+footer a:hover{color:var(--murekkep)}
+.altson{
+  margin-top:40px;padding-top:22px;border-top:1px solid var(--cizgi);
+  display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;
+  font-size:13px;color:var(--soluk);
+}
+.tanitimcumle{color:var(--soluk);max-width:44ch;margin-top:14px}
+
+/* ortak alt bilgi */
+.altizgara{grid-template-columns:1.5fr 1fr 1.2fr 1.2fr}
+@media (max-width:900px){.altizgara{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.altizgara{grid-template-columns:1fr}}
+footer li{margin-bottom:0}
+footer li a{display:inline-block;padding:7px 0;min-height:24px}
+.altson span{display:block}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kap ustsatir">
+    <a class="logo" href="/index.html">
+      <svg viewBox="0 0 64 64" aria-label="STOKVIN">
+        <g fill="none" stroke="currentColor" stroke-linecap="butt">
+          <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
+          <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+            <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+          </g>
+        </g>
+      </svg>
+      <span>
+        <span class="logoyazi">STOKVIN</span>
+        <span class="logoalt">Kâr Paneli</span>
+      </span>
+    </a>
+    <nav>
+      <a class="gizlekucuk" href="/index.html">Ana sayfa</a>
+      <a class="gizlekucuk" href="/kullanim-kosullari.html">Kullanım koşulları</a>
+      <a class="gizlekucuk" href="/iptal-iade.html">İptal ve iade</a>
+      <a class="dugme bos" href="/giris.html">Giriş</a>
+    </nav>
+  </div>
+</header>
+
+<main class="kap yasal">
+  <div class="bas">
+    <h1>Sayfa bulunamadı</h1>
+    <p class="ozet">Aradığınız sayfa yok ya da adresi değişmiş olabilir.</p>
+  </div>
+  <section class="madde">
+    <p><a href="/index.html">Ana sayfaya dön</a> ya da <a href="/iletisim.html">bize yazın</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="kap">
+    <div class="altizgara">
+      <div>
+        <a class="logo" href="/index.html">
+          <svg viewBox="0 0 64 64" aria-label="STOKVIN">
+            <g fill="none" stroke="currentColor" stroke-linecap="butt">
+              <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
+              <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+                <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+              </g>
+            </g>
+          </svg>
+          <span class="logoyazi">STOKVIN</span>
+        </a>
+        <p class="tanitimcumle">
+          Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
+          kendi ihtiyacından çıktı.
+        </p>
+        <p class="tanitimcumle">STOKVIN'i Emine Erden şahıs işletmesi işletiyor.</p>
+      </div>
+      <div>
+        <h4>Panel</h4>
+        <ul>
+          <li><a href="/index.html">Ana sayfa</a></li>
+          <li><a href="/index.html#fark">Farkı ne?</a></li>
+          <li><a href="/index.html#yontem">Nasıl hesaplıyor?</a></li>
+          <li><a href="/index.html#eklenti">Chrome eklentisi</a></li>
+          <li><a href="/index.html#fiyat">Fiyat</a></li>
+          <li><a href="/index.html#sss">Sık sorulanlar</a></li>
+          <li><a href="/giris.html">Giriş</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Yasal</h4>
+        <ul>
+          <li><a href="/gizlilik.html">Gizlilik politikası</a></li>
+          <li><a href="/kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a></li>
+          <li><a href="/on-bilgilendirme.html">Satın Almadan Önce: Özet</a></li>
+          <li><a href="/iptal-iade.html">İptal ve iade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <ul>
+          <li><a href="/iletisim.html">İletişim bilgileri</a></li>
+          <li><a href="mailto:destek@stokvin.com">destek@stokvin.com</a></li>
+          <li><a href="https://wa.me/905519672827" rel="noopener">WhatsApp: 0551 967 28 27</a></li>
+          <li><a href="https://www.instagram.com/stokvin_/" rel="noopener">Instagram: @stokvin_</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="altson">
+      <span>© 2026 STOKVIN</span>
+      <span>Trendyol, Trendyol'un tescilli markasıdır. STOKVIN bağımsız bir üründür, Trendyol ile bir bağı yoktur.</span>
+      <span>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

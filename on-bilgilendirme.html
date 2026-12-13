@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>On Bilgilendirme Formu &mdash; STOKVIN</title>
-<meta name="description" content="STOKVIN aboneligi satin alinmadan once okunmasi gereken on bilgilendirme formu: saglayici bilgileri, fiyat, ifa, cayma hakki ve fesih.">
-<meta name="robots" content="noindex">
+<title>Satın Almadan Önce: Özet — STOKVIN</title>
+<meta name="description" content="STOKVIN aboneliğini satın almadan önce bilmeniz gerekenler: kim sattığı, ne sattığı, fiyat, ödeme, iptal ve iade, veriler.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%230D3B66' stroke-linecap='butt'%3E%3Crect x='5.5' y='5.5' width='53' height='53' rx='12.5' stroke-width='7'/%3E%3Cg transform='translate(15.5,10) scale(0.61111)' stroke-width='13'%3E%3Cpath d='M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{
@@ -79,17 +78,6 @@ nav a:hover{color:var(--murekkep)}
 
 .yasal{max-width:820px;margin:0 auto;padding:0 24px}
 .bas{padding:56px 0 8px}
-.taslakkutu{
-  border:2px dashed var(--uyari);border-radius:12px;padding:18px 22px;margin:26px 0 0;
-  background:color-mix(in srgb,var(--uyari) 9%,transparent);font-size:15px;color:var(--yazi);
-}
-.taslakkutu strong{color:var(--uyari)}
-.taslakkutu p+p{margin-top:9px}
-.doldur{
-  display:inline-block;padding:2px 10px;border-radius:6px;
-  border:1.5px dashed var(--uyari);background:color-mix(in srgb,var(--uyari) 15%,transparent);
-  color:var(--uyari);font-weight:700;font-size:14.5px;line-height:1.5;
-}
 .ozet{
   background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;
   padding:24px 26px;margin-top:30px;
@@ -137,11 +125,6 @@ td b{color:var(--yazi)}
 .kunye table{min-width:420px}
 .kunye td:first-child{white-space:nowrap;color:var(--yazi);font-weight:600;width:40%}
 .kunye tr:last-child td{border-bottom:0}
-.soru{
-  border-inline-start:3px solid var(--uyari);padding:2px 0 2px 16px;margin:16px 0;
-  font-size:15.5px;color:var(--yazi);
-}
-.soru b{color:var(--uyari)}
 .onemli{
   background:var(--kart);border:1px solid var(--cizgi);border-inline-start:4px solid var(--murekkep);
   border-radius:12px;padding:20px 24px;margin:18px 0;
@@ -166,6 +149,14 @@ footer a:hover{color:var(--murekkep)}
   font-size:13px;color:var(--soluk);
 }
 .tanitimcumle{color:var(--soluk);max-width:44ch;margin-top:14px}
+
+/* ortak alt bilgi */
+.altizgara{grid-template-columns:1.5fr 1fr 1.2fr 1.2fr}
+@media (max-width:900px){.altizgara{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.altizgara{grid-template-columns:1fr}}
+footer li{margin-bottom:0}
+footer li a{display:inline-block;padding:7px 0;min-height:24px}
+.altson span{display:block}
 </style>
 </head>
 <body>
@@ -188,7 +179,7 @@ footer a:hover{color:var(--murekkep)}
     </a>
     <nav>
       <a class="gizlekucuk" href="index.html">Ana sayfa</a>
-      <a class="gizlekucuk" href="mesafeli-satis.html">Mesafeli satış</a>
+      <a class="gizlekucuk" href="iletisim.html">İletişim</a>
       <a class="gizlekucuk" href="iptal-iade.html">İptal ve iade</a>
       <a class="dugme bos" href="giris.html">Giriş</a>
     </nav>
@@ -197,27 +188,15 @@ footer a:hover{color:var(--murekkep)}
 
 <main class="yasal">
 
-  <div class="taslakkutu" style="margin-top:26px">
-    <strong>TASLAK — YAYINA ALINMADAN ÖNCE DOLDURULACAK VE AVUKATA OKUTULACAK.</strong>
-    <p>Bu metin bir yapay zekâ tarafından yazılmıştır. <b>Avukat kontrolünden geçmemiştir.</b>
-    Tek kuruş tahsilat yapılmadan önce bir avukatın okuması gerekir.</p>
-    <p>Sayfada <span class="doldur">[DOLDURULACAK: …]</span> şeklinde işaretlenmiş her kutu
-    gerçek bir bilgiyle değiştirilmelidir. Bir tanesi bile boş kaldıysa bu sayfa yayına alınmaz.</p>
-    <p><b>Bu form neden ayrı bir sayfa?</b> Mesafeli Sözleşmeler Yönetmeliği,
-    sözleşmenin kendisinden <b>ayrı</b> bir ön bilgilendirme yapılmasını ve müşterinin bunu
-    sözleşmeden önce okuyup onaylamasını arar. Sözleşme metnini göstermek tek başına yetmez.</p>
-  </div>
-
   <div class="bas">
     <span class="etiket">Yasal</span>
-    <h1>Ön Bilgilendirme Formu</h1>
+    <h1>Satın Almadan Önce: Özet</h1>
     <p class="altyazi">
-      Aboneliği satın almadan <b>önce</b> okumanız gereken bilgiler. Ödeme ekranında bu formu
-      onayladığınızı işaretlemeniz istenir; ancak ondan sonra
-      <a href="mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a> kurulur.
+      Aboneliği satın almadan <b>önce</b> bilmeniz gerekenlerin kısa özeti. Ödeme öncesinde bu
+      özet gösterilir ve onayınız kaydedilir. Sözleşmenin tamamı
+      <a href="kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a>'ndedir.
     </p>
-    <p class="tarih">Yürürlük tarihi: <span class="doldur">11.09.2026</span>
-      &nbsp;·&nbsp; Son güncelleme: <span class="doldur">01.10.2026</span></p>
+    <p class="tarih">Son güncelleme: 13.12.2026</p>
   </div>
 
   <div class="ozet">
@@ -226,12 +205,11 @@ footer a:hover{color:var(--murekkep)}
       <li>Satın aldığınız şey <b>bir internet hizmetine abonelik</b>tir. Kargoyla gelen bir
         ürün yoktur, elinize fiziksel bir şey geçmez.</li>
       <li>Ödemeniz alınır alınmaz hizmet <b>anında açılır.</b></li>
-      <li>Hizmet anında açıldığı için <b>yasal cayma hakkı bu satışta kullanılamaz.</b>
-        Sebebini 6. maddede yazdık.</li>
-      <li>Buna rağmen <b>kendi irademizle 14 günlük iade imkânı</b> tanıyoruz. Bu bir yasal
-        zorunluluk değil, bizim verdiğimiz sözdür ve bu formda yazılı olduğu için bağlayıcıdır.</li>
-      <li>Aboneliği <b>panelin içinden tek tıkla</b> iptal edersiniz. İptal için bizi aramanız,
-        e-posta yazmanız veya sebep bildirmeniz gerekmez.</li>
+      <li>Hizmeti ticari amaçla aldığınız için tüketici mevzuatındaki cayma hakkı bu satışa
+        uygulanmaz ve ödenen dönemin ücreti iade edilmez. Ücretli pakete geçmeden önce paneli
+        <b>30 gün ücretsiz</b> deneyebilirsiniz.</li>
+      <li>Aboneliği <b>destek@stokvin.com adresine e-posta yazarak</b> iptal edersiniz. İptal için
+        bizi aramanız veya sebep bildirmeniz gerekmez.</li>
     </ul>
   </div>
 
@@ -243,36 +221,28 @@ footer a:hover{color:var(--murekkep)}
       <li><a href="#m3">Fiyat ve tüm vergiler dâhil toplam tutar</a></li>
       <li><a href="#m4">Ödeme şekli ve tahsilat</a></li>
       <li><a href="#m5">Hizmetin ifası — ne zaman başlar</a></li>
-      <li><a href="#m6">Cayma hakkı ve neden kullanılamadığı</a></li>
-      <li><a href="#m7">Kendi irademizle verdiğimiz 14 günlük iade</a></li>
-      <li><a href="#m8">Sözleşmenin süresi ve fesih</a></li>
-      <li><a href="#m9">Şikâyet ve uyuşmazlık — nereye başvurulur</a></li>
-      <li><a href="#m10">Kişisel veriler ve Trendyol anahtarınız</a></li>
-      <li><a href="#m11">Cayma hakkı formu</a></li>
+      <li><a href="#m6">Cayma hakkı uygulanmaz</a></li>
+      <li><a href="#m7">Sözleşmenin süresi ve fesih</a></li>
+      <li><a href="#m8">Şikâyet ve uyuşmazlık</a></li>
+      <li><a href="#m9">Kişisel veriler ve Trendyol anahtarınız</a></li>
     </ol>
   </div>
 
   <section class="madde" id="m1">
     <h2>1. Hizmeti sunan (sağlayıcı) bilgileri</h2>
-    <p>6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun gereği hizmeti sunan
-    tarafın tanıtıcı bilgileri aşağıdadır.</p>
+    <p>Hizmeti sunan tarafın tanıtıcı bilgileri aşağıdadır. Adres ve diğer iletişim bilgileri için <a href="iletisim.html">İletişim</a> sayfasına bakın.</p>
     <div class="kunye kaydir">
       <table>
-        <tr><td>Unvan</td><td><span class="doldur">Emine Erden (şahıs işletmesi)</span></td></tr>
-        <tr><td>Adres</td><td><span class="doldur">Melikgazi / Kayseri</span></td></tr>
-        <tr><td>Telefon</td><td><span class="doldur">0551 482 32 23</span></td></tr>
-        <tr><td>E-posta</td><td><span class="doldur">destek@stokvin.com</span></td></tr>
-        <tr><td>Vergi dairesi / no</td><td><span class="doldur">Erciyes Vergi Dairesi, VKN 8350995619</span></td></tr>
-        <tr><td>MERSİS no</td><td><span class="doldur">yok (şahıs işletmesi)</span></td></tr>
-        <tr><td>KEP adresi</td><td><span class="doldur">yok</span></td></tr>
-        <tr><td>ETBİS kaydı</td><td><span class="doldur">[DOLDURULACAK: ETBİS kayıt bilgisi — kayıt yapılmadan satış başlatılamaz]</span></td></tr>
-        <tr><td>İnternet adresi</td><td><span class="doldur">stokvin.com</span></td></tr>
+        <tr><td>Unvan</td><td>Emine Erden (şahıs işletmesi, esnaf); işletme adı: Stokvin</td></tr>
+        <tr><td>Adres</td><td>bkz. <a href="iletisim.html">İletişim</a></td></tr>
+        <tr><td>Telefon / WhatsApp</td><td>0551 967 28 27</td></tr>
+        <tr><td>E-posta</td><td>destek@stokvin.com</td></tr>
+        <tr><td>Vergi dairesi / no</td><td>Erciyes Vergi Dairesi, VKN 8350995619</td></tr>
+        <tr><td>MERSİS no</td><td>yok (şahıs işletmesi)</td></tr>
+        <tr><td>KEP adresi</td><td>emine.erden.2@hs01.kep.tr</td></tr>
+        <tr><td>ETBİS kaydı</td><td>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</td></tr>
+        <tr><td>İnternet adresi</td><td>stokvin.com</td></tr>
       </table>
-    </div>
-    <div class="soru">
-      <b>Emre'ye not:</b> Bu tablodaki hiçbir satır boş kalamaz. ETBİS kaydı, Ticaret
-      Bakanlığı mevzuatına göre <b>faaliyete başlamadan önce</b> yapılır — yani ilk satıştan
-      önce. ETBİS için de önce şirket (şahıs veya limited) gerekir.
     </div>
   </section>
 
@@ -281,7 +251,7 @@ footer a:hover{color:var(--murekkep)}
     <p>STOKVIN, Trendyol satıcılarının <b>net kârını</b> hesaplayan, internet üzerinden
     kullanılan bir panel hizmetidir. Fiziksel bir ürün değildir; kargo, teslimat ve montaj
     söz konusu değildir.</p>
-    <p>Hizmet, sizin Trendyol satıcı panelinizden aldığınız <b>okuma yetkili API anahtarı</b>
+    <p>Hizmet, sizin Trendyol satıcı panelinizden aldığınız <b>API anahtarı</b>
     ile mağazanızın verilerini okur ve şu hesapları yapar:</p>
     <ul>
       <li>Sipariş bazında komisyon, kargo, KDV ve ürün maliyeti düşülmüş <b>net kâr</b></li>
@@ -290,7 +260,7 @@ footer a:hover{color:var(--murekkep)}
       <li>Müşteri sorularına, yazdığınız cevap kurallarından hazırlanıp <b>onayınızla
         gönderilen</b> taslak cevaplar</li>
       <li>Teslim edilmiş ama faturası kesilmemiş siparişlerin listesi (panel fatura kesmez)</li>
-      <li>Gelişmiş ve Profesyonel paketlerde, özelliği açarsanız, iade edilen siparişin faturasının BIEN'de <b>onayınızla</b> iptali</li>
+      <li>Gelişmiş ve Profesyonel paketlerde BIEN'de iade faturası iptali (<b>yakında</b>; şu anda çalışmıyor)</li>
       <li>Hakediş dökümünün denetimi: ödenmeyen siparişler, eksik yazılan tutarlar, sebebi açıklanmayan kesintiler</li>
       <li>Faturalanan kargo desisinin denetimi</li>
       <li>Bulunan farklar için itiraz metni (itirazı siz iletirsiniz)</li>
@@ -307,16 +277,16 @@ footer a:hover{color:var(--murekkep)}
       <h3>Ne yapmaz</h3>
       <p>STOKVIN <b>stoğunuza dokunmaz.</b> Stok güncellemez, ürün açmaz, sipariş onaylamaz.
       Bu işlemler hizmette hiç yoktur. Fatura da kesmez.</p>
-      <p>Mağazanıza giden işlemler üçtür ve <b>üçü de sizin açtığınız bir anahtara bağlıdır</b>:
-      müşteri sorusuna onayladığınız cevabın gönderilmesi, (açtıysanız) iade faturasının BIEN'de
-      iptali ve (açtıysanız) fiyat güncelleme. Üçü de varsayılan olarak kapalıdır.
-      <b>Otomatik fiyat güncelleme açılırsa</b> panel, her ürün için belirlenen taban fiyatın
-      altına inmez; maliyeti girilmemiş üründe çalışmaz; yazdığı her fiyatı eski fiyatı ve
-      saatiyle listeler; anahtarı kapattığınız anda durur. Fiyatı şu anki fiyatın iki katından
-      fazlasına çıkaracak bir değişiklik, siz panelde ayrıca onaylamadan gönderilmez. Bir <b>tavan fiyat</b> da
-      belirleyebilirsiniz. Anahtar ancak açma ekranında taban fiyatlarınızı görüp ayrıca
-      onayladığınızda açılır ve bu onay kaydedilir. Şartların tamamı
-      <a href="kullanim-kosullari.html#m3-1">Kullanım Koşulları 3.1</a> maddesindedir.</p>
+      <p>Mağazanıza giden işlemler ikidir ve <b>ikisi de sizin açtığınız bir anahtara bağlıdır</b>:
+      müşteri sorusuna onayladığınız cevabın gönderilmesi ve (açtıysanız) fiyat güncelleme.
+      İkisi de varsayılan olarak kapalıdır. <b>Otomatik fiyat güncelleme açılırsa</b> panel, her
+      ürün için belirlenen taban fiyatın altına inmez; maliyeti girilmemiş üründe çalışmaz;
+      yazdığı her fiyatı eski fiyatı ve saatiyle listeler; anahtarı kapattığınız anda durur.
+      Fiyatı şu anki fiyatın iki katından fazlasına çıkaracak bir değişiklik, siz panelde ayrıca
+      onaylamadan gönderilmez. Bir <b>tavan fiyat</b> da belirleyebilirsiniz. Anahtar ancak açma
+      ekranında taban fiyatlarınızı görüp ayrıca onayladığınızda açılır ve bu onay kaydedilir.
+      Şartların tamamı <a href="kullanim-kosullari.html#m3-1">Kullanım Koşulları 3.1</a>
+      maddesindedir. BIEN'de fatura iptali yakında eklenecektir ve şu anda çalışmaz.</p>
       <p>Hesaplanan rakamlar bir <b>karar destek bilgisidir</b>, mali müşavir raporu veya resmî
       muhasebe kaydı değildir. Vergi beyanınızın dayanağı olarak kullanılamaz.</p>
     </div>
@@ -335,25 +305,25 @@ footer a:hover{color:var(--murekkep)}
         </thead>
         <tbody>
           <tr>
-            <td><b>Ücretsiz</b><br><span class="kucuk">ayda 100 sipariş</span></td>
+            <td><b>Ücretsiz</b><br><span class="kucuk">ayda 100 sipariş · 50 üründe buybox takibi</span></td>
             <td>₺0</td>
             <td>₺0</td>
             <td><b>₺0</b></td>
           </tr>
           <tr>
-            <td><b>Başlangıç</b><br><span class="kucuk">ayda 3.000 sipariş · 200 soru taslağı</span></td>
+            <td><b>Başlangıç</b><br><span class="kucuk">ayda 3.000 sipariş · 200 soru taslağı · 500 yorum analizi · 500 üründe buybox takibi</span></td>
             <td>₺416,66</td>
             <td>₺83,33</td>
             <td><b>₺499,99</b></td>
           </tr>
           <tr>
-            <td><b>Gelişmiş</b><br><span class="kucuk">ayda 10.000 sipariş · 800 soru taslağı</span></td>
+            <td><b>Gelişmiş</b><br><span class="kucuk">ayda 10.000 sipariş · 800 soru taslağı · 1.500 yorum analizi · 3.000 üründe buybox takibi</span></td>
             <td>₺916,66</td>
             <td>₺183,33</td>
             <td><b>₺1.099,99</b></td>
           </tr>
           <tr>
-            <td><b>Profesyonel</b><br><span class="kucuk">ayda 30.000 sipariş · 1.500 soru taslağı</span></td>
+            <td><b>Profesyonel</b><br><span class="kucuk">ayda 30.000 sipariş · 1.500 soru taslağı · 3.000 yorum analizi · 10.000 üründe buybox takibi</span></td>
             <td>₺1.666,66</td>
             <td>₺333,33</td>
             <td><b>₺1.999,99</b></td>
@@ -362,15 +332,15 @@ footer a:hover{color:var(--murekkep)}
       </table>
     </div>
     <p>Tablodaki toplam, kartınızdan çekilen tutardır; üstüne başka vergi eklenmez. Yıllık
-    ödemede aynı toplamın %20 eksiği çekilir.</p>
+    ödemede tek seferde şu tutar çekilir: Başlangıç ₺4.799,88, Gelişmiş ₺10.559,88,
+    Profesyonel ₺19.199,88 (KDV dâhil). Bu, aylık karşılığı sırasıyla ₺399,99, ₺879,99 ve
+    ₺1.599,99 eden ayrı bir fiyat yapısıdır.</p>
     <p>Kâr analizi, günlük raporun rakamları, hakediş, desi ve stok denetimi, kampanya hesabı ve uyarılar dört pakette de açıktır; Ücretsiz ve Başlangıç paketlerinde günlük raporun
-    rakamları verilir, yapay zekânın yazdığı yorum verilmez. BIEN ile fatura iptali yalnız Gelişmiş ve Profesyonel paketlerde bulunur. Otomatik fiyat güncelleme
+    rakamları verilir, yapay zekânın yazdığı yorum verilmez. BIEN ile fatura iptali yakında yalnız Gelişmiş ve Profesyonel paketlerde olacaktır. Otomatik fiyat güncelleme
     (Kullanım Koşulları 3.1) yalnız Gelişmiş ve Profesyonel paketlerde bulunur; Ücretsiz ve
     Başlangıç paketlerinde rakibin fiyat hareketleri gösterilir, fiyat yazılmaz. Ücretsiz pakette
     yapay zekâ soru taslağı, yorum analizi ve kopya ilan takibi bulunmaz. Paketler aylık sipariş, yapay zekâ
-    soru taslağı, yorum analizi, buybox takibindeki ürün ve mağaza sayısı (Ücretsiz 1,
-    Başlangıç 1, Gelişmiş 3, Profesyonel 5) bakımından ayrılır. Yıllık ödemede %20 indirim
-    uygulanır. <b>Sınırsız paket yoktur</b>, her paketin rakamı bellidir. Bir sınırın %80'ine
+    soru taslağı, yorum analizi, buybox takibindeki ürün ve mağaza sayısı (Ücretsiz 1, Başlangıç 1, Gelişmiş 3, Profesyonel 5) bakımından ayrılır. <b>Sınırsız paket yoktur</b>, her paketin rakamı bellidir. Bir sınırın %80'ine
     ve %100'üne gelindiğinde e-posta ve panel içi uyarı yapılır. <b>Aylık sipariş sınırı
     dolduğunda o ay yeni siparişler panele alınmaz ve kâr, hakediş ve stok rakamları hatalı
     olur.</b> Diğer sınırlar dolduğunda yalnız o sınıra bağlı iş kısıtlanır; ayrıntısı
@@ -378,14 +348,13 @@ footer a:hover{color:var(--murekkep)}
     sınırlar ay başında yenilenir veya üst pakete geçersiniz. <b>Paket ücreti dışında sizden
     başka bir tutar tahsil edilmez</b>; sınır aşımı için ek ücretlendirme yoktur.</p>
     <p>Fiyat dışında sizden alınan <b>başka hiçbir ücret yoktur</b>: kurulum ücreti, açılış
-    bedeli, kargo bedeli, aracılık bedeli yoktur. Bankanızın uyguladığı taksit farkı varsa o
-    banka ile aranızdadır.</p>
+    bedeli, kargo bedeli, aracılık bedeli yoktur. Ödeme tek çekimdir; taksit yapılmaz.</p>
     <p>Fiyat artışı, ödediğiniz paket süresi bitene kadar uygulanmaz: aylık ödeyen o ayın, yıllık ödeyen o yılın sonuna kadar eski fiyattan devam eder. Yenilemede yeni fiyat geçerlidir. Artış en az 30 gün önceden e-posta ile bildirilir.</p>
   </section>
 
   <section class="madde" id="m4">
     <h2>4. Ödeme şekli ve tahsilat</h2>
-    <p>Ödeme, <span class="doldur">PayTR</span> altyapısı
+    <p>Ödeme, PayTR altyapısı
     üzerinden kredi kartı / banka kartı ile yapılır.
     <b>Kart bilgileriniz bize hiçbir zaman ulaşmaz</b>, ödeme kuruluşunun kendi ekranında
     girilir ve orada saklanır.</p>
@@ -393,128 +362,72 @@ footer a:hover{color:var(--murekkep)}
     başında aynı tutar aynı karttan çekilir. Her tahsilattan sonra e-posta ile bilgi verilir ve
     fatura düzenlenir.</p>
     <p>Ücretsiz paket, hesabınızın açıldığı günden itibaren 30 gün kullanılır ve kart bilgisi istenmez. Süre dolunca panel kilitlenir; devam etmek için ücretli bir paket seçmeniz gerekir. Bir Trendyol mağazası (satıcı numarası) ücretsiz paketi yalnız bir kez kullanabilir; aynı mağaza başka bir hesaptan ücretsiz pakete bağlanamaz. Bu kontrol için mağazanın satıcı numarası, hesabınız silinse de 1 yıl saklanır ve sonra silinir.</p>
+    <p>Ödeme alınamazsa 3 gün yeniden denenir, 4. gün hesap askıya alınır; askı 30 gün sürer ve
+    sonunda hesap kapanır. Ayrıntı: <a href="iptal-iade.html#m9">İptal ve İade</a>.</p>
   </section>
 
   <section class="madde" id="m5">
     <h2>5. Hizmetin ifası — ne zaman başlar</h2>
     <p>Ödemeniz onaylandığı anda hesabınız açılır ve hizmeti <b>hemen</b> kullanmaya
     başlarsınız. Beklenecek bir teslim süresi yoktur.</p>
-    <p>Bu "anında ifa" durumu, aşağıdaki 6. maddedeki cayma hakkı sonucunun sebebidir. Bu
-    yüzden ödeme ekranında ayrıca <b>"hizmetin hemen başlamasını istiyorum"</b> onayı alınır.</p>
+    <p>Hizmet ödeme anında açıldığından, bu satışta ayrıca bir teslim ya da bekleme süresi
+    yoktur.</p>
   </section>
 
   <section class="madde" id="m6">
-    <h2>6. Cayma hakkı ve neden kullanılamadığı</h2>
-    <p>Mesafeli Sözleşmeler Yönetmeliği'nin <b>15. maddesinin (ğ) bendi</b>, "elektronik
-    ortamda anında ifa edilen hizmetler veya tüketiciye anında teslim edilen gayrimaddi
-    mallara ilişkin sözleşmeler" için cayma hakkını istisna tutar.</p>
-    <p>STOKVIN aboneliği bu tanıma girer: ödeme anında hizmet açılır ve kullanılmaya başlanır.
-    Bu nedenle <b>14 günlük yasal cayma hakkı bu satışta kullanılamaz.</b></p>
-    <div class="onemli">
-      <h3>Bunu size burada söylememiz zorunlu</h3>
-      <p>Aynı Yönetmelik, cayma hakkının kullanılamadığı hâllerde <b>tüketicinin bu haktan
-      yararlanamayacağının ön bilgilendirmede açıkça bildirilmesini</b> arar. Söylenmezse
-      istisna işlemez ve cayma hakkı doğar.</p>
-      <p>Bu satırı okuyup ödeme ekranında onayladığınızda, hizmetin hemen başlamasını istediğinizi
-      ve bu nedenle cayma hakkınızın bulunmadığını bildiğinizi kabul etmiş olursunuz.</p>
-    </div>
-    <p><b>Şirket olarak satın alıyorsanız</b> zaten "tüketici" sayılmayabilirsiniz; bu durumda
-    Tüketicinin Korunması Hakkında Kanun'un cayma hükümleri baştan uygulanmaz. Hangi durumda
-    olduğunuzu satın alma anında biz bilemediğimiz için bu form her iki ihtimale göre yazılmıştır.</p>
+    <h2>6. Cayma hakkı uygulanmaz</h2>
+    <p>STOKVIN, ticari faaliyet yürüten satıcılara (tacir ve esnaf) satılır. Bu satışa
+    tüketici mevzuatındaki cayma hakkı uygulanmaz. Hizmet ödeme anında açıldığı için de ayrı
+    bir cayma süresi işlemez. Ödenen dönemin ücreti iade edilmez; iadenin yapıldığı hâller
+    <a href="iptal-iade.html#m3">İptal ve İade Koşulları</a>'nda yazılıdır. Ücretli pakete
+    geçmeden önce paneli 30 gün ücretsiz deneyebilirsiniz.</p>
   </section>
 
   <section class="madde" id="m7">
-    <h2>7. Kendi irademizle verdiğimiz 14 günlük iade</h2>
-    <p>6. maddede yazılı olduğu üzere yasal cayma hakkınız yoktur. Buna rağmen:</p>
-    <div class="onemli">
-      <h3>İlk 14 gün içinde memnun kalmazsanız ödediğinizi iade ederiz</h3>
-      <p>Sebep bildirmeniz gerekmez. Talebinizi
-      <span class="doldur">destek@stokvin.com</span> adresine yazmanız
-      veya panelin içindeki iptal düğmesini kullanmanız yeterlidir.</p>
-      <p>Bu <b>yasal bir zorunluluk değil</b>, bizim verdiğimiz sözdür. Bu formda yazılı
-      olduğu için bağlayıcıdır ve tek taraflı olarak geri alınamaz.</p>
-    </div>
-    <p>İade, ödemenin yapıldığı karta ve aynı yoldan yapılır. Ödeme kuruluşuna ilettikten sonra
-    paranın kartınıza geçmesi bankanıza bağlıdır; genellikle birkaç iş günü sürer.
-    Ayrıntı: <a href="iptal-iade.html">İptal ve İade</a>.</p>
-  </section>
-
-  <section class="madde" id="m8">
-    <h2>8. Sözleşmenin süresi ve fesih</h2>
+    <h2>7. Sözleşmenin süresi ve fesih</h2>
     <p>Abonelik <b>belirsiz sürelidir</b>: iptal edilmediği sürece dönem dönem yenilenir.
     Asgari taahhüt süresi <b>yoktur</b> — "en az 12 ay kalacaksın" gibi bir şart uygulanmaz.</p>
     <div class="onemli">
-      <h3>İptal, abone olmaktan daha zor olamaz</h3>
-      <p>Abonelik Sözleşmeleri Yönetmeliği, sağlayıcının feshi zorlaştıran bir yöntem
-      belirlemesini yasaklar. Üyeliği bir formla açtıysanız, kapatmak da o kadar kolay olmak
-      zorundadır.</p>
-      <p>Bu yüzden iptal <b>panelin içinde tek tıkla</b> yapılır. Bizi aramanız, sebep
-      açıklamanız, "vazgeç" ekranlarından geçmeniz istenmez.</p>
-      <p>Fesih talebiniz bize ulaştığı tarihten itibaren <b>en geç 7 gün içinde</b> yerine
-      getirilir. Bu süre içinde yerine getirilmezse, hizmeti kullanmaya devam etmiş olsanız
-      bile sizden ücret talep edilemez.</p>
+      <h3>İptal tek bir e-postadır</h3>
+      <p>Kayıtlı e-posta adresinizden destek@stokvin.com adresine yazmanız yeterlidir. Bizi
+      aramanız, sebep açıklamanız ya da "vazgeç" ekranlarından geçmeniz istenmez.</p>
+      <p>İptali en geç 1 iş günü içinde işler ve size yazılı teyit göndeririz.</p>
     </div>
     <p>İptal ettiğinizde ödemesini yaptığınız dönemin sonuna kadar hizmeti kullanmaya devam
     edersiniz; bir sonraki dönemde tahsilat yapılmaz. Verilerinizin ne zaman silineceği
     <a href="gizlilik.html">Gizlilik Politikası</a>'nda yazılıdır.</p>
   </section>
 
-  <section class="madde" id="m9">
-    <h2>9. Şikâyet ve uyuşmazlık — nereye başvurulur</h2>
-    <p>Önce bize yazın: <span class="doldur">destek@stokvin.com</span>.
-    Çözemezsek, tüketici sıfatıyla satın aldıysanız
-    <b>Tüketici Hakem Heyetleri</b> ve <b>Tüketici Mahkemeleri</b>'ne başvurabilirsiniz.</p>
-    <p>Başvurunun hangi mercie yapılacağı, uyuşmazlığın parasal değerine göre değişir ve
-    bu sınırlar <b>her yıl yeniden belirlenir</b>:
-    <span class="doldur">[DOLDURULACAK: yürürlükteki parasal sınırlar — yayına almadan önce
-    Ticaret Bakanlığı'nın güncel tebliğinden bakılacak, ezberden yazılmayacak]</span>.</p>
-    <p>Şirket sıfatıyla satın aldıysanız tüketici mercileri kapalıdır; yetkili mahkeme ve icra
-    daireleri <span class="doldur">Kayseri Mahkemeleri ve İcra Daireleri</span>.</p>
+  <section class="madde" id="m8">
+    <h2>8. Şikâyet ve uyuşmazlık — nereye başvurulur</h2>
+    <p>Önce bize yazın: destek@stokvin.com ya da WhatsApp 0551 967 28 27. Mesajınıza en geç
+    2 iş günü içinde cevap veririz.</p>
+    <p>Çözemezsek, hizmeti ticari amaçla aldığınız için uyuşmazlıkta yetkili mahkeme ve icra
+    daireleri Kayseri Mahkemeleri ve İcra Daireleridir; ayrıntı
+    <a href="kullanim-kosullari.html#m16">Kullanım Koşulları'nın ilgili maddesindedir</a>.</p>
   </section>
 
-  <section class="madde" id="m10">
-    <h2>10. Kişisel veriler ve Trendyol anahtarınız</h2>
+  <section class="madde" id="m9">
+    <h2>9. Kişisel veriler ve Trendyol anahtarınız</h2>
     <p>Hizmetin çalışması için Trendyol satıcı panelinizden aldığınız API anahtarını bize
-    vermeniz gerekir. Bu anahtar <b>sunucumuzda şifreli olarak saklanır</b>; nasıl saklandığı,
+    vermeniz gerekir. Bu anahtar <b>sunucumuzda şifrelenmiş olarak saklanır</b>; nasıl saklandığı,
     kimin erişebildiği ve iptal ettiğinizde ne olduğu
     <a href="gizlilik.html">Gizlilik Politikası</a>'nda ayrıntısıyla yazılıdır.</p>
     <p>Anahtarı <b>istediğiniz an Trendyol panelinizden iptal edebilirsiniz.</b> İptal ettiğiniz
-    anda bizim erişimimiz de biter — bunun için bizden izin almanız gerekmez.</p>
-    <p>Müşterilerinizin ad, adres ve telefon bilgileri <b>çekilmez ve saklanmaz.</b>
-    Hesaplama için gerekli olan tutar, komisyon, kargo ve ürün bilgileridir.</p>
-  </section>
-
-  <section class="madde" id="m11">
-    <h2>11. Cayma hakkı formu</h2>
-    <p>6. maddede açıkladığımız gibi bu satışta yasal cayma hakkı doğmaz. Yönetmelik yine de
-    formun bilgilendirmeye eklenmesini ister; 7. maddedeki 14 günlük iade talebiniz için de
-    aşağıdaki metni kullanabilirsiniz.</p>
-    <div class="onemli">
-      <p><b>Kime:</b> <span class="doldur">Emine Erden (şahıs işletmesi)</span>,
-      <span class="doldur">Melikgazi / Kayseri</span>,
-      <span class="doldur">destek@stokvin.com</span></p>
-      <p>Aşağıdaki hizmete ilişkin sözleşmeden cayma hakkımı / iade hakkımı kullanıyorum:</p>
-      <p>Sözleşme tarihi: …………………<br>
-      Abone e-posta adresi: …………………<br>
-      Plan: …………………<br>
-      Ad soyad / unvan: …………………<br>
-      Tarih ve imza (kâğıt üzerinde gönderiliyorsa): …………………</p>
-    </div>
-    <p>Bu formu doldurmak zorunda değilsiniz. Panelin içindeki iptal düğmesi veya bize
-    yazacağınız düz bir e-posta da geçerlidir.</p>
+    anda bizim erişimimiz de biter — bunun için bizden izin almanız gerekmez. İsterseniz
+    destek@stokvin.com adresine yazarak da silinmesini isteyebilirsiniz.</p>
+    <p>Sipariş kayıtlarındaki alıcı adı, adresi ve telefonu <b>diske hiç yazılmaz.</b>
+    Hesaplama için gerekli olan tutar, komisyon, kargo ve ürün bilgileri alınır. Müşteri
+    soru metni ise saklanır ve cevap kuralını seçmek için yapay zekâ sağlayıcısına iletilir;
+    soru metni müşterinin yazdığı serbest metin olduğundan içinde kişisel bilgi bulunabilir.
+    Anahtarınız ve verileriniz iptalden sonra en geç 30 gün içinde silinir.</p>
   </section>
 
   <section class="madde">
-    <h2>Bu formu onaylamadan satış yapılamaz</h2>
-    <p>Ödeme ekranında bu form ayrı bir onay kutusuyla sunulur ve onayladığınız an, tarihiyle
-    birlikte kaydedilir. Ayrıca formun bir kopyası e-posta ile size gönderilir — Yönetmelik,
-    bilgilendirmenin <b>kalıcı veri saklayıcısı</b> ile verilmesini arar; ekranda göstermek
-    tek başına yetmez.</p>
-    <div class="soru">
-      <b>Henüz kurulmadı:</b> Onayın kaydedilmesi ve formun e-posta ile gönderilmesi ödeme
-      ekranıyla birlikte yazılacak. Bu iki parça çalışmadan tahsilat başlatılamaz.
-    </div>
-    <p class="tarih">Son güncelleme: <span class="doldur">01.10.2026</span></p>
+    <h2>Onay ve kayıt</h2>
+    <p>Bu özet ödemeden önce gösterilir; onayınız tarih ve sürüm numarasıyla kaydedilir ve
+    özetin bir kopyası e-posta ile size gönderilir.</p>
+    <p class="tarih">Son güncelleme: 13.12.2026</p>
   </section>
 
 </main>
@@ -538,6 +451,7 @@ footer a:hover{color:var(--murekkep)}
           Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
           kendi ihtiyacından çıktı.
         </p>
+        <p class="tanitimcumle">STOKVIN'i Emine Erden şahıs işletmesi işletiyor.</p>
       </div>
       <div>
         <h4>Panel</h4>
@@ -547,6 +461,7 @@ footer a:hover{color:var(--murekkep)}
           <li><a href="index.html#yontem">Nasıl hesaplıyor?</a></li>
           <li><a href="index.html#eklenti">Chrome eklentisi</a></li>
           <li><a href="index.html#fiyat">Fiyat</a></li>
+          <li><a href="index.html#sss">Sık sorulanlar</a></li>
           <li><a href="giris.html">Giriş</a></li>
         </ul>
       </div>
@@ -554,16 +469,25 @@ footer a:hover{color:var(--murekkep)}
         <h4>Yasal</h4>
         <ul>
           <li><a href="gizlilik.html">Gizlilik politikası</a></li>
-          <li><a href="kullanim-kosullari.html">Kullanım koşulları</a></li>
-          <li><a href="on-bilgilendirme.html">Ön bilgilendirme formu</a></li>
-          <li><a href="mesafeli-satis.html">Mesafeli satış sözleşmesi</a></li>
+          <li><a href="kullanim-kosullari.html">Kullanım Koşulları ve Abonelik Sözleşmesi</a></li>
+          <li><a href="on-bilgilendirme.html">Satın Almadan Önce: Özet</a></li>
           <li><a href="iptal-iade.html">İptal ve iade</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>İletişim</h4>
+        <ul>
+          <li><a href="iletisim.html">İletişim bilgileri</a></li>
+          <li><a href="mailto:destek@stokvin.com">destek@stokvin.com</a></li>
+          <li><a href="https://wa.me/905519672827" rel="noopener">WhatsApp: 0551 967 28 27</a></li>
+          <li><a href="https://www.instagram.com/stokvin_/" rel="noopener">Instagram: @stokvin_</a></li>
         </ul>
       </div>
     </div>
     <div class="altson">
       <span>© 2026 STOKVIN</span>
       <span>Trendyol, Trendyol'un tescilli markasıdır. STOKVIN bağımsız bir üründür, Trendyol ile bir bağı yoktur.</span>
+      <span>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</span>
     </div>
   </div>
 </footer>
