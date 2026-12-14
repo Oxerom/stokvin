@@ -84,10 +84,12 @@ input[aria-invalid="true"]{border-color:var(--zarar)}
 .ipucu{color:var(--soluk);font-size:13.5px;margin:-13px 0 16px}
 .hata.acik + .ipucu{display:none}
 
-button.gonder{
+.gonder{
+  display:block;box-sizing:border-box;text-align:center;text-decoration:none;
   width:100%;padding:13px;border:0;border-radius:10px;background:var(--murekkep);
   color:var(--zemin);font:inherit;font-size:16px;font-weight:600;cursor:pointer;
 }
+.gonder.ikinci{background:transparent;color:var(--murekkep);border:1.5px solid var(--murekkep);margin:10px 0 16px}
 .sonuc{
   margin-top:18px;padding:14px 16px;border-radius:10px;font-size:14.5px;display:none;
   border:2px dashed var(--uyari);background:color-mix(in srgb,var(--uyari) 9%,transparent);
@@ -137,58 +139,13 @@ footer .logo{margin-bottom:0}
 </a>
 
 <div class="kutu">
-  <div class="sekmeler" role="tablist">
-    <button class="sekme" id="sekmeGiris" role="tab" aria-selected="true">Giriş yap</button>
-    <button class="sekme" id="sekmeKayit" role="tab" aria-selected="false">Hesap aç</button>
-  </div>
+  <h1 id="baslik">Panele geç</h1>
+  <p class="altyazi" id="altyazi">Giriş ve hesap açma panelin kendi adresinde yapılır: panel.stokvin.com</p>
 
-  <h1 id="baslik">Tekrar hoş geldin</h1>
-  <p class="altyazi" id="altyazi">Panelini açmak için e-postanı ve şifreni yaz.</p>
-
-  <form id="form" novalidate>
-    <div id="adAlani" hidden>
-      <label for="ad">Mağaza adı</label>
-      <input type="text" id="ad" autocomplete="organization">
-      <div class="hata" id="hataAd">Mağaza adını yaz.</div>
-    </div>
-
-    <label for="eposta">E-posta</label>
-    <input type="email" id="eposta" autocomplete="email" inputmode="email">
-    <div class="hata" id="hataEposta">Geçerli bir e-posta yaz.</div>
-
-    <div id="sifreAlani">
-      <label for="sifre">Şifre</label>
-      <div class="sifresar">
-        <input type="password" id="sifre" autocomplete="current-password">
-        <button type="button" class="goz" id="goz" aria-pressed="false" aria-label="Şifreyi göster" title="Şifreyi göster">
-          <svg class="acik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
-          <svg class="kapali" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>
-        </button>
-      </div>
-      <div class="hata" id="hataSifre">Şifreni yaz.</div>
-      <div class="ipucu" id="ipucuSifre" hidden>En az 8 karakter.</div>
-      <p class="unuttum" id="unuttumAlani"><a href="#" id="unuttumBag">Şifremi unuttum</a></p>
-    </div>
-    <p class="geri" id="geriAlani" hidden><a href="#" id="geriBag">← Girişe dön</a></p>
-
-    <div id="onayAlani" hidden>
-      <label class="onay" for="onay">
-        <input type="checkbox" id="onay">
-        <span><a href="kullanim-kosullari.html" target="_blank" rel="noopener">Kullanım Koşulları</a>'nı ve
-          <a href="gizlilik.html" target="_blank" rel="noopener">Gizlilik Politikası</a>'nı okudum, kabul ediyorum.</span>
-      </label>
-      <p class="onaynot">Ücretsiz paketi kullandığın mağazanın satıcı numarası 1 yıl saklanır;
-        aynı mağaza ücretsiz paketi ikinci kez alamaz.</p>
-      <div class="hata" id="hataOnay">Hesap açmak için koşulları kabul etmelisin.</div>
-    </div>
-
-    <button class="gonder" type="submit" id="gonder">Giriş yap</button>
-  </form>
-
-  <div class="sonuc" id="sonuc">
-    <strong>Panel henüz açılmadı.</strong>
-    Hiçbir bilgi gönderilmedi ve hiçbir yere kaydedilmedi.
-  </div>
+  <a class="gonder" id="girisBag" href="https://panel.stokvin.com/giris">Giriş yap</a>
+  <a class="gonder ikinci" id="kayitBag" href="https://panel.stokvin.com/kayit">Hesap aç</a>
+  <p class="onaynot" style="margin-left:0">Hesap ücretsiz paketle açılır. Ücretsiz paketi kullandığın mağazanın satıcı
+    numarası 1 yıl saklanır; aynı mağaza ücretsiz paketi ikinci kez alamaz.</p>
 
   <div class="notlar">
     <p>Trendyol anahtarın burada istenmez. Hesabın açıldıktan sonra panelin içinden bağlanır.</p>
@@ -202,92 +159,13 @@ footer .logo{margin-bottom:0}
 
 <script>
 (function(){
-  var kayitMi = false;
-  var form = document.getElementById("form");
-  var sonuc = document.getElementById("sonuc");
-  var adAlani = document.getElementById("adAlani");
-
-  // Three modes: "giris", "kayit", "unuttum" (reset link, engine token lives 1 hour).
-  var mod = "giris";
-  function modSec(yeni){
-    mod = yeni;
-    kayitMi = (mod === "kayit");
-    var unuttum = (mod === "unuttum");
-    document.getElementById("sekmeGiris").setAttribute("aria-selected", String(!kayitMi));
-    document.getElementById("sekmeKayit").setAttribute("aria-selected", String(kayitMi));
-    adAlani.hidden = !kayitMi;
-    document.getElementById("onayAlani").hidden = !kayitMi;
-    document.getElementById("sifreAlani").hidden = unuttum;
-    document.getElementById("ipucuSifre").hidden = !kayitMi;
-    document.getElementById("unuttumAlani").hidden = (mod !== "giris");
-    document.getElementById("geriAlani").hidden = !unuttum;
-    // Length rule only when a NEW password is set (kayıt); login just needs it filled.
-    document.getElementById("hataSifre").textContent =
-      kayitMi ? "Şifre en az 8 karakter olmalı." : "Şifreni yaz.";
-    document.getElementById("baslik").textContent =
-      kayitMi ? "Hesap aç" : unuttum ? "Şifreni sıfırla" : "Tekrar hoş geldin";
-    document.getElementById("altyazi").textContent =
-      kayitMi ? "Mağaza adını, e-postanı ve bir şifre yaz."
-      : unuttum ? "E-postanı yaz, sıfırlama bağlantısı gönderelim. Bağlantı 1 saat geçerli."
-      : "Panelini açmak için e-postanı ve şifreni yaz.";
-    document.getElementById("gonder").textContent =
-      kayitMi ? "Hesap aç" : unuttum ? "Sıfırlama bağlantısı gönder" : "Giriş yap";
-    document.getElementById("sifre").setAttribute("autocomplete", kayitMi ? "new-password" : "current-password");
-    sonuc.classList.remove("acik");
-    temizle();
-  }
-
-  document.getElementById("sekmeGiris").addEventListener("click", function(){ modSec("giris"); });
-  document.getElementById("sekmeKayit").addEventListener("click", function(){ modSec("kayit"); });
-  document.getElementById("unuttumBag").addEventListener("click", function(olay){ olay.preventDefault(); modSec("unuttum"); });
-  document.getElementById("geriBag").addEventListener("click", function(olay){ olay.preventDefault(); modSec("giris"); });
-
-  // Show / hide the password. Nothing is sent; the field only changes type.
-  document.getElementById("goz").addEventListener("click", function(){
-    var sifre = document.getElementById("sifre");
-    var gosteriliyor = (sifre.type === "text");
-    sifre.type = gosteriliyor ? "password" : "text";
-    this.setAttribute("aria-pressed", String(!gosteriliyor));
-    this.setAttribute("aria-label", gosteriliyor ? "Şifreyi göster" : "Şifreyi gizle");
-    this.title = gosteriliyor ? "Şifreyi göster" : "Şifreyi gizle";
-    sifre.focus();
-  });
-
-  function isaretle(alanId, hataId, hataliMi){
-    document.getElementById(alanId).setAttribute("aria-invalid", String(hataliMi));
-    document.getElementById(hataId).classList.toggle("acik", hataliMi);
-  }
-
-  function temizle(){
-    isaretle("ad","hataAd",false);
-    isaretle("eposta","hataEposta",false);
-    isaretle("sifre","hataSifre",false);
-    isaretle("onay","hataOnay",false);
-  }
-
-  form.addEventListener("submit", function(olay){
-    olay.preventDefault();
-    temizle();
-    var tamam = true;
-
-    if (kayitMi && document.getElementById("ad").value.trim() === ""){
-      isaretle("ad","hataAd",true); tamam = false;
-    }
-    var eposta = document.getElementById("eposta").value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(eposta)){
-      isaretle("eposta","hataEposta",true); tamam = false;
-    }
-    var sifre = document.getElementById("sifre").value;
-    if (mod === "kayit" ? sifre.length < 8 : (mod === "giris" && sifre === "")){
-      isaretle("sifre","hataSifre",true); tamam = false;
-    }
-
-    if (kayitMi && !document.getElementById("onay").checked){
-      isaretle("onay","hataOnay",true); tamam = false;
-    }
-
-    sonuc.classList.toggle("acik", tamam);
-  });
+  // A package button on the landing page arrives as giris.html?paket=...;
+  // pass it on so the panel's sign-up form opens with that package selected.
+  var paket = new URLSearchParams(location.search).get("paket");
+  if (["ucretsiz","baslangic","gelismis","profesyonel"].indexOf(paket) === -1) return;
+  var adres = "https://panel.stokvin.com/kayit?paket=" + paket;
+  document.getElementById("kayitBag").href = adres;
+  location.replace(adres);
 })();
 </script>
 
