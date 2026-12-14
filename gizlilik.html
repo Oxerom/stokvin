@@ -264,8 +264,9 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
     <h2>2. Hangi bilgilerinizi alıyoruz?</h2>
 
     <h3>a) Hesap bilgileri</h3>
-    <p>Kayıt olurken siz verirsiniz: ad soyad, e-posta adresi, telefon numarası, firma unvanı,
-      vergi dairesi ve vergi numarası, fatura adresi, şifreniz. Şifreniz düz metin olarak
+    <p>Siz verirsiniz. Kayıt olurken: mağaza veya firma adı, e-posta adresi, vergi numarası,
+      şifreniz. İlk ödemeden önce: firma unvanı (şahıs işletmesinde ad soyad), vergi dairesi,
+      fatura adresi, telefon numarası. Şifreniz düz metin olarak
       değil, geri döndürülemeyen bir yöntemle (argon2id) saklanır; biz de göremeyiz.</p>
 
     <h3>b) Ödeme bilgileri</h3>
@@ -273,6 +274,12 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
       PayTR
       üzerinden alınır; kart numaranız doğrudan o kuruluşa gider. Bizde sadece ödemenin
       tutarı, tarihi, sonucu ve fatura bilgileri kalır.</p>
+    <p>Ödeme kuruluşu her ödemede şu bilgileri ister, biz de yalnızca ödeme için PayTR'a
+      iletiriz: e-posta adresiniz, firma unvanınız (şahıs işletmesinde adınız soyadınız),
+      fatura adresiniz, telefon numaranız, sipariş numarası, tutar ve paket adı. Unvan,
+      vergi dairesi, fatura adresi ve telefonu ilk ödemeden önce bir kez sorarız; sonradan
+      panelden düzeltebilirsiniz. Ödeme kuruluşu ayrıca ödeme anındaki IP adresinizi ister;
+      bu adres yalnızca o an PayTR'a iletilir, bizde saklanmaz.</p>
 
     <h3>c) Trendyol satıcı bilgileriniz</h3>
     <p>Verdiğiniz API anahtarıyla Trendyol'dan şunları okuruz: satıcı (cari) numaranız,
@@ -422,7 +429,9 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
         gönderimi burada olacaktır. Bu hizmet henüz devreye alınmadı; alındığında bu madde
         doğrulanıp güncellenecektir.</li>
       <li><b>Ödeme kuruluşu:</b>
-        PayTR (Türkiye) — sadece ödeme için gerekli bilgiler; kart bilgisi bizde tutulmaz</li>
+        PayTR (Türkiye) — sadece ödeme için gerekli bilgiler: e-posta, unvan, fatura adresi,
+        telefon, sipariş numarası, tutar, paket adı ve ödeme anındaki IP adresi (madde 2-b);
+        kart bilgisi bizde tutulmaz</li>
             <li><b>Mali müşavir / muhasebe:</b> fatura ve tahsilat kayıtları</li>
       <li><b>Yapay zekâ sağlayıcısı (Anthropic, ABD):</b> müşteri sorusuna uyan cevap kuralı
         seçilirken <b>yalnızca soru metni</b> işlenmek üzere iletilir. Soru metninde kişisel bilgi
