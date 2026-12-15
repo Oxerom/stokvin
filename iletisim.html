@@ -299,5 +299,16 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
   </div>
 </footer>
 
+<script>
+/* sayaç: giriş + WhatsApp/telefon tıklaması adedi (sayac.oxerom.com.tr). Kişi bilgisi gitmez, çerez yok. Kendi tarayıcını saydırmamak için adresi bir kez #sayma ile aç. */
+(function(){var say=function(t){try{if(navigator.webdriver||location.protocol!=='https:'||localStorage.getItem('sayma'))return;navigator.sendBeacon('https://sayac.oxerom.com.tr/s',t)}catch(e){}};
+try{if(location.hash==='#sayma')localStorage.setItem('sayma','1')}catch(e){}
+var k=function(h){return h.replace(/^www\./,'')},r='',n='';
+try{r=document.referrer?k(new URL(document.referrer).hostname):''}catch(e){}
+try{n=performance.getEntriesByType('navigation')[0].type}catch(e){}
+if(r!==k(location.hostname)&&n!=='reload'&&n!=='back_forward')say('giris');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('tel:')===0)say('tel');else if(h.indexOf('wa.me/')>=0)say('wa')},true);
+})();
+</script>
 </body>
 </html>
