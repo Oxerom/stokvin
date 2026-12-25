@@ -194,7 +194,7 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
       Bu koşullar, STOKVIN hizmetini kullanan satıcı ile hizmeti veren firma arasındaki
       sözleşmedir. Hesap açtığınızda bu koşulları kabul etmiş olursunuz.
     </p>
-    <p class="tarih">Son güncelleme: 14.12.2026</p>
+    <p class="tarih">Son güncelleme: 24.12.2026</p>
   </div>
 
   <div class="ozet">
@@ -203,7 +203,7 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
       <li>STOKVIN bir <b>hesaplama ve raporlama aracıdır.</b> Muhasebe programı değildir, mali
         müşavir yerine geçmez.</li>
       <li>Trendyol API anahtarınızla mağazanızı okuruz. Trendyol'a yalnız <b>sizin açtığınız
-        anahtarla</b> iki şey göndeririz: onayladığınız soru cevabı ve (Gelişmiş ile
+        anahtarla</b> iki şey göndeririz: soru cevabı (onayladığınız ya da otomatik cevabı açtıysanız <a href="#m3-2">madde 3.2</a> şartlarına uyan) ve (Gelişmiş ile
         Profesyonel pakette) otomatik fiyat güncelleme. Stoğunuza hiçbir ayarda dokunmayız.</li>
       <li>Panelde gördüğünüz rakamlar bilgi amaçlıdır. <b>Fiyat kararı sizindir.</b></li>
       <li>Abonelik aylık veya yıllıktır ve iptal edilmedikçe kendiliğinden yenilenir. <b>İstediğiniz an iptal edebilirsiniz;</b> yıllık abonelikte dönem ortasında iade yoktur.</li>
@@ -219,7 +219,8 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
       <li><a href="#m1">Taraflar</a></li>
       <li><a href="#m2">Tanımlar</a></li>
       <li><a href="#m3">Hizmet ne yapar, ne yapmaz</a>
-        &mdash; <a href="#m3-1">3.1 Fiyat güncelleme (varsayılan kapalı)</a></li>
+        &mdash; <a href="#m3-1">3.1 Fiyat güncelleme (varsayılan kapalı)</a>,
+        <a href="#m3-2">3.2 Otomatik soru cevaplama (varsayılan kapalı)</a></li>
       <li><a href="#m4">Hesap açma ve hesap güvenliği</a></li>
       <li><a href="#m5">Trendyol API anahtarı</a></li>
       <li><a href="#m6">Trendyol ile ilişkimiz yok</a></li>
@@ -297,7 +298,8 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
         onaylamaz veya iptal etmez. Bu işlemler hizmette hiç yoktur ve hiçbir ayarla
         açılamaz.</p>
       <p><b>Mağazanıza giden her işlem sizin açtığınız bir anahtara bağlıdır.</b> Bunlar
-        ikidir: müşteri sorusuna onayladığınız cevabın gönderilmesi ve (açtıysanız) aşağıdaki
+        ikidir: müşteri sorusuna cevap gönderilmesi (siz onaylayınca; otomatik cevabı açarsanız
+        <a href="#m3-2">madde 3.2</a> şartlarıyla onaysız) ve (açtıysanız) aşağıdaki
         3.1 maddesinde düzenlenen fiyat güncelleme. İkisi de varsayılan olarak kapalıdır.
         BIEN ile iade faturası iptali yakında eklenecektir; şu an hizmette çalışmaz.</p>
       <p><b>Fatura kesmez.</b> Faturası kesilmesi gereken siparişleri yalnız listeler; kesme
@@ -364,6 +366,23 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
         aynen uygulanır.</li>
     </ol>
 
+    <h3 id="m3-2">3.2 Otomatik soru cevaplama — yalnız siz açarsanız</h3>
+    <p>Bu özellik kapalı gelir; kapalıyken hiçbir cevap siz onaylamadan gönderilmez. Sorular
+      ekranında otomatik soru cevaplamayı açar ve “Onay verince gönder” anahtarını kapalı
+      bırakırsanız, aşağıdaki şartların tamamını sağlayan cevap <b>sizden tek tek onay
+      istenmeden</b> müşteriye gönderilir:</p>
+    <ul>
+      <li>cevap, sizin yazdığınız bir cevap kuralının metninden hazırlanmıştır,</li>
+      <li>sorunun o kurala uyduğu yüksek güvenle belirlenmiştir,</li>
+      <li>cevap panelin metin denetiminde bir uyarıya takılmamıştır.</li>
+    </ul>
+    <p>Diğer sorular onayınızı veya cevabınızı bekler. Otomatik giden cevaplar gönderilenler
+      listesinde “Otomatik gönderildi” diye işaretlenir. Anahtarı istediğiniz an
+      kapatabilirsiniz; gönderilmiş cevap bununla geri alınmaz.</p>
+    <p>Cevap müşteriye mağazanızın adıyla ulaşır. Yapay zekâ soruya yanlış kuralı seçebilir.
+      Kurallarınızın doğru ve güncel olmasından ve gönderilen cevapları kontrol etmekten siz
+      sorumlusunuz. STOKVIN’in sorumluluğu madde 12’deki sınırlara tabidir.</p>
+
     <h3>Rakamların doğruluğu</h3>
     <p>Hesaplarımızın kaynağı Trendyol'un kendi verisidir. Trendyol'un verisi eksik, gecikmeli
       veya hatalı gelirse panelin rakamı da öyle olur. Ayrıca girdiğiniz ürün maliyeti ve desi
@@ -400,8 +419,7 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
 
     <h3>5.2 Anahtarla ne yaparız</h3>
     <p>Anahtarla mağazanızın verilerini <b>okuruz.</b> Trendyol'a yalnız iki gönderim yaparız
-      ve ikisi de <b>sizin açtığınız</b> bir anahtara bağlıdır: müşteri sorusuna onayladığınız
-      cevabın iletilmesi ve Gelişmiş ile Profesyonel pakette
+      ve ikisi de <b>sizin açtığınız</b> bir anahtara bağlıdır: müşteri sorusuna cevap iletilmesi (onayınızla; otomatik cevabı açtıysanız <a href="#m3-2">madde 3.2</a> şartlarıyla) ve Gelişmiş ile Profesyonel pakette
       <a href="#m3-1">madde 3.1</a> şartlarıyla otomatik fiyat güncelleme. İkisi de kapalı
       gelir.</p>
     <p>Bunların dışında yazma, değiştirme, silme veya sipariş işleme yapmayız. Bu, sözleşmeden
@@ -639,7 +657,7 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
   <section class="madde" id="ek-veri">
     <h2>Ek: Veri İşleme Eki</h2>
     <p>Bu ek, Trendyol mağazanızdan okuduğumuz ve içinde başkalarına ait kişisel veri bulunabilen
-      kayıtlar (sipariş, müşteri sorusu gibi) bakımından tarafların rollerini düzenler.</p>
+      kayıtlar (sipariş, müşteri sorusu, ürün yorumu gibi) bakımından tarafların rollerini düzenler.</p>
     <ul>
       <li>Bu kayıtlar bakımından <b>veri sorumlusu sizsiniz; STOKVIN sizin adınıza veri işleyendir.</b>
         Verileri yalnız bu sözleşmedeki hizmeti size sunmak için işleriz; kendi amacımız için
@@ -650,8 +668,9 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
       <li>Bir veri ihlali öğrendiğimizde size gecikmeksizin, en geç 48 saat içinde e-posta ile bildiririz.</li>
       <li>Alıcılarınıza karşı aydınlatma yükümlülüğü size aittir.</li>
       <li><b>Alt işleyenler:</b> barındırma ve e-posta gönderimi için Keyubu (Türkiye); ödeme için PayTR
-        (Türkiye); soru taslağı için yapay zekâ sağlayıcısı Anthropic (ABD), ona yalnız soru
-        metni gönderilir. Ayrıntı <a href="gizlilik.html">Gizlilik Politikası</a>'ndadır.</li>
+        (Türkiye); soru taslağı ve yorum özeti için yapay zekâ sağlayıcısı Anthropic (ABD);
+        ona soru metni, yorum özeti istediğinizde de ürün adı ile yorumların yıldızı ve metni
+        gönderilir. Ayrıntı <a href="gizlilik.html">Gizlilik Politikası</a>'ndadır.</li>
       <li>Sözleşme sona erdiğinde verileriniz gizlilik politikasında yazan süreler içinde silinir.</li>
     </ul>
   </section>
