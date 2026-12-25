@@ -68,7 +68,37 @@ nav a:hover{color:var(--murekkep)}
 }
 .dolu{background:var(--murekkep);color:var(--zemin)}
 .bos{background:transparent;color:var(--murekkep)}
-@media (max-width:900px){nav .gizlekucuk{display:none}}
+.navliste{display:flex;align-items:center;gap:24px}
+.menudugme{display:none;font:inherit;font-size:22px;line-height:1;width:48px;height:48px;align-items:center;justify-content:center;background:transparent;border:1.5px solid var(--cizgi);border-radius:10px;color:var(--murekkep);cursor:pointer}
+.menudugme:focus-visible{outline:2px solid var(--murekkep);outline-offset:2px}
+@media (max-width:900px){
+  .menudugme{display:flex}
+  nav{position:relative;gap:12px}
+  .navliste{
+    display:none;position:absolute;top:calc(100% + 10px);inset-inline-end:0;flex-direction:column;
+    align-items:stretch;gap:0;min-width:220px;padding:8px;background:var(--zemin);z-index:20;
+    border:1px solid var(--cizgi);border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.18);
+  }
+  .navliste.acik{display:flex}
+  .navliste a{display:flex;align-items:center;min-height:48px;padding:0 12px;border-radius:8px;font-size:16px}
+  .navliste a:hover{background:var(--kart)}
+}
+/* Phone: table rows are written one under the other (25.12.2026). */
+@media (max-width:760px){
+  main table,.kunye table{min-width:0 !important;width:100%;display:block}
+  main table thead{display:none}
+  main table tbody{display:block}
+  main table tr{display:block;padding:10px 0;border-bottom:1px solid var(--cizgi)}
+  main table tr:last-child{border-bottom:0}
+  main table td{display:block;padding:2px 14px;border-bottom:0}
+  main table td:first-child,.kunye td:first-child{white-space:normal;width:auto;color:var(--yazi);font-weight:600}
+  main table td[data-b]::before{
+    content:attr(data-b);display:block;margin-top:7px;font-size:11.5px;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--soluk);font-weight:600;
+  }
+  main .kaydir{box-shadow:none;overflow-x:visible}
+  main .kaydir::after{display:none}
+}
 
 .etiket{
   display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
@@ -178,9 +208,12 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
       </span>
     </a>
     <nav>
-      <a class="gizlekucuk" href="index.html">Ana sayfa</a>
-      <a class="gizlekucuk" href="iletisim.html">İletişim</a>
-      <a class="gizlekucuk" href="iptal-iade.html">İptal ve iade</a>
+      <button type="button" class="menudugme" id="menudugme" aria-expanded="false" aria-controls="navliste" aria-label="Menü">&#9776;</button>
+      <div class="navliste" id="navliste">
+      <a href="index.html">Ana sayfa</a>
+      <a href="index.html#fiyat">Fiyat</a>
+      <a href="iletisim.html">İletişim</a>
+      </div>
       <a class="dugme bos" href="giris.html">Giriş</a>
     </nav>
   </div>
@@ -230,11 +263,11 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
 
   <section class="madde" id="m1">
     <h2>1. Hizmeti sunan (sağlayıcı) bilgileri</h2>
-    <p>Hizmeti sunan tarafın tanıtıcı bilgileri aşağıdadır. Adres ve diğer iletişim bilgileri için <a href="iletisim.html">İletişim</a> sayfasına bakın.</p>
+    <p>Hizmeti sunan tarafın tanıtıcı bilgileri aşağıdadır. Bütün iletişim yolları <a href="iletisim.html">İletişim</a> sayfasında da yer alır.</p>
     <div class="kunye kaydir">
       <table>
         <tr><td>Unvan</td><td>Emine Erden (şahıs işletmesi, esnaf); işletme adı: Stokvin</td></tr>
-        <tr><td>Adres</td><td>bkz. <a href="iletisim.html">İletişim</a></td></tr>
+        <tr><td>Adres</td><td>Hisarcık Mah. Zile Sok. No: 7A Melikgazi / Kayseri</td></tr>
         <tr><td>Telefon / WhatsApp</td><td>0551 967 28 27</td></tr>
         <tr><td>E-posta</td><td>destek@stokvin.com</td></tr>
         <tr><td>Vergi dairesi / no</td><td>Erciyes Vergi Dairesi, VKN 8350995619</td></tr>
@@ -305,27 +338,27 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
         <tbody>
           <tr>
             <td><b>Ücretsiz</b><br><span class="kucuk">ayda 100 sipariş · 50 üründe buybox takibi</span></td>
-            <td>₺0</td>
-            <td>₺0</td>
-            <td><b>₺0</b></td>
+            <td data-b="Aylık ücret (KDV hariç)">₺0</td>
+            <td data-b="%20 KDV">₺0</td>
+            <td data-b="Toplam (KDV dâhil)"><b>₺0</b></td>
           </tr>
           <tr>
             <td><b>Başlangıç</b><br><span class="kucuk">ayda 3.000 sipariş · 200 soru taslağı · 500 yorum analizi · 500 üründe buybox takibi</span></td>
-            <td>₺416,66</td>
-            <td>₺83,33</td>
-            <td><b>₺499,99</b></td>
+            <td data-b="Aylık ücret (KDV hariç)">₺416,66</td>
+            <td data-b="%20 KDV">₺83,33</td>
+            <td data-b="Toplam (KDV dâhil)"><b>₺499,99</b></td>
           </tr>
           <tr>
             <td><b>Gelişmiş</b><br><span class="kucuk">ayda 10.000 sipariş · 800 soru taslağı · 1.500 yorum analizi · 3.000 üründe buybox takibi</span></td>
-            <td>₺916,66</td>
-            <td>₺183,33</td>
-            <td><b>₺1.099,99</b></td>
+            <td data-b="Aylık ücret (KDV hariç)">₺916,66</td>
+            <td data-b="%20 KDV">₺183,33</td>
+            <td data-b="Toplam (KDV dâhil)"><b>₺1.099,99</b></td>
           </tr>
           <tr>
             <td><b>Profesyonel</b><br><span class="kucuk">ayda 30.000 sipariş · 1.500 soru taslağı · 3.000 yorum analizi · 10.000 üründe buybox takibi</span></td>
-            <td>₺1.666,66</td>
-            <td>₺333,33</td>
-            <td><b>₺1.999,99</b></td>
+            <td data-b="Aylık ücret (KDV hariç)">₺1.666,66</td>
+            <td data-b="%20 KDV">₺333,33</td>
+            <td data-b="Toplam (KDV dâhil)"><b>₺1.999,99</b></td>
           </tr>
         </tbody>
       </table>
@@ -507,5 +540,18 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <!-- WhatsApp sabit butonu (24.12.2026): sağ altta hep görünür; tıklaması sayaçta "wa" olarak sayılır -->
 <a class="wa-sabit" href="https://wa.me/905519672827?text=Merhaba%2C%20STOKVIN%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın: 0551 967 28 27" title="WhatsApp ile yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
 <style>.wa-sabit{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.28);transition:transform .15s}.wa-sabit:hover,.wa-sabit:focus-visible{transform:scale(1.08)}.wa-sabit svg{width:32px;height:32px;fill:#fff}@media print{.wa-sabit{display:none}}</style>
+<script>
+(function () {
+  var dugme = document.getElementById("menudugme");
+  var liste = document.getElementById("navliste");
+  if (!dugme || !liste) { return; }
+  function kapat() { liste.classList.remove("acik"); dugme.setAttribute("aria-expanded", "false"); }
+  dugme.addEventListener("click", function () {
+    var acik = liste.classList.toggle("acik");
+    dugme.setAttribute("aria-expanded", acik ? "true" : "false");
+  });
+  liste.addEventListener("click", function (e) { if (e.target.tagName === "A") { kapat(); } });
+})();
+</script>
 </body>
 </html>
