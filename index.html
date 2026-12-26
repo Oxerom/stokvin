@@ -72,9 +72,9 @@ header{
 }
 .ustsatir{display:flex;align-items:center;gap:20px;height:68px}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0}
-.logo svg{display:block;height:30px;width:auto;color:var(--murekkep)}
-.logoyazi{font-weight:700;font-size:18px;letter-spacing:.06em;display:block}
-.logoalt{font-size:11px;color:var(--soluk);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:-3px}
+.logo svg{display:block;height:26px;width:auto;color:var(--murekkep)}
+.logoalt{font-size:11px;color:var(--soluk);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;padding-inline-start:11px;border-inline-start:1px solid var(--cizgi);line-height:22px}
+@media (max-width:480px){.logoalt{display:none}}
 nav{margin-inline-start:auto;display:flex;align-items:center;gap:24px}
 nav a{color:var(--soluk);text-decoration:none;font-size:15px;white-space:nowrap}
 nav a:hover{color:var(--murekkep)}
@@ -269,7 +269,7 @@ ul.maddeler li strong,ul.maddeler li b{color:var(--yazi)}
    differences read side by side (Emre 15.09.2026). Each card spans 3 + one row per
    feature + 1 rows of the shared grid: name, price, order line, features, button. */
 @supports (grid-template-rows:subgrid){
-  .paketler .paket{display:grid;grid-row:span 20;grid-template-rows:subgrid;row-gap:0}
+  .paketler .paket{display:grid;grid-row:span 12;grid-template-rows:subgrid;row-gap:0}
   .paketler .paket ul{display:contents}
   .paketler .paket li{margin:0 0 11px}
   .paketler .paket li:first-child{margin-top:24px}
@@ -288,6 +288,15 @@ ul.maddeler li strong,ul.maddeler li b{color:var(--yazi)}
   border-inline-start:0;border-bottom:2px solid var(--soluk);
 }
 
+.fiyatnot{list-style:none;padding:0;margin:20px 0 0;max-width:70ch;display:grid;gap:10px}
+.fiyatnot li{position:relative;padding-inline-start:20px;color:var(--soluk);font-size:16px}
+.fiyatnot li::before{content:"";position:absolute;inset-inline-start:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--soluk)}
+.fiyatnot b{color:var(--yazi);font-weight:600}
+.herpaket{margin-top:20px;background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:24px 30px}
+.herpaket h3{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk);font-weight:600;margin:0}
+.herpaket ul{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:11px 24px}
+.herpaket li{position:relative;padding-inline-start:26px;font-size:15px;color:var(--soluk)}
+.herpaket li::before{content:"";position:absolute;inset-inline-start:3px;top:6px;width:11px;height:6px;border-inline-start:2px solid var(--kar);border-bottom:2px solid var(--kar);transform:rotate(-45deg)}
 details{border-bottom:1px solid var(--cizgi);padding:20px 0}
 details summary{
   cursor:pointer;font-weight:600;font-size:17px;list-style:none;
@@ -333,18 +342,26 @@ footer a:hover{color:var(--murekkep)}
 <header>
   <div class="kap ustsatir">
     <a class="logo" href="#">
-      <svg viewBox="0 0 64 64" aria-label="STOKVIN">
-        <g fill="none" stroke="currentColor" stroke-linecap="butt">
-          <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
-          <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+      <svg viewBox="-2 -2 521 92" role="img" aria-label="STOKVIN">
+        <g fill="none" stroke="currentColor" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+          <g transform="scale(1.375)">
+            <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
+            <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+              <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+            </g>
+          </g>
+          <g transform="translate(116,8)" stroke-width="13">
             <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+            <path d="M85 6.5 V65.5 M60 6.5 H110"/>
+            <rect x="127.5" y="6.5" width="41" height="59" rx="16"/>
+            <path d="M195.5 6.5 V65.5 M234.5 6.5 L202 36 L234.5 65.5"/>
+            <path d="M254.5 6.5 L278 56.5 L301.5 6.5"/>
+            <path d="M323.5 6.5 V65.5"/>
+            <path d="M351.5 6.5 V65.5 M394.5 6.5 V65.5 M351.5 6.5 L394.5 65.5"/>
           </g>
         </g>
       </svg>
-      <span>
-        <span class="logoyazi">STOKVIN</span>
-        <span class="logoalt">Kâr Paneli</span>
-      </span>
+      <span class="logoalt">Kâr Paneli</span>
     </a>
     <nav>
       <button type="button" class="menudugme" id="menudugme" aria-expanded="false" aria-controls="navliste" aria-label="Menü">&#9776;</button>
@@ -972,23 +989,12 @@ footer a:hover{color:var(--murekkep)}
   <div class="kap">
     <span class="etiket">Fiyat</span>
     <h2>Dört paket, her sınırın rakamı belli.</h2>
-    <p class="altyazi">
-      Kâr analizi, hakediş, desi ve stok denetimi, kampanya hesabı, uyarılar ve eklenti her
-      pakette açık. Paketler rakamlarla ayrılır: aylık sipariş, soru taslağı, yorum analizi,
-      buybox takibindeki ürün ve mağaza sayısı.
-    </p>
-    <p class="altyazi">
-      Ücretsiz pakette yapay zekâ soru taslağı, yorum analizi ve kopya ilan takibi yok;
-      bunlar Başlangıç'tan itibaren gelir. Günlük
-      raporun yazılı yorumu ve otomatik fiyat güncelleme Gelişmiş ve Profesyonel pakette var. BIEN ile fatura iptali de bu paketlerde olacak; yakında geliyor.
-      Ücretsiz ve Başlangıç'ta günlük raporun rakamları gelir, rakibin fiyat hareketlerini
-      görürsün, fiyatı Trendyol'a sen girersin.
-    </p>
-    <p class="altyazi">
-      Ücretsiz paket, hesabın açıldığı günden itibaren 30 gün kullanılır; süre bitince devam
-      etmek için bir paket seçersin. Bir mağaza ücretsiz paketi yalnız bir kez kullanabilir.
-      Yıllık ödemede aylık karşılığı daha düşüktür; tutarlar aşağıda yazılı. Fiyatlara %20 KDV dahildir.
-    </p>
+    <ul class="fiyatnot">
+      <li><b>Paketler rakamlarla ayrılır:</b> aylık sipariş, soru taslağı, yorum analizi, buybox takibindeki ürün ve mağaza sayısı.</li>
+      <li><b>Ücretsiz paket 30 gün kullanılır, kart istenmez.</b> Bir mağaza yalnız bir kez kullanabilir; süre bitince devam etmek için bir paket seçersin.</li>
+      <li><b>Otomatik fiyat olmayan paketlerde</b> rakibin fiyat hareketlerini görürsün, fiyatı Trendyol'a sen girersin.</li>
+      <li><b>Yıllık ödemede aylık karşılığı daha düşüktür;</b> tutarlar aşağıda yazılı. Fiyatlara %20 KDV dahildir.</li>
+    </ul>
 
     <div class="donem" role="group" aria-label="Ödeme dönemi" hidden>
       <button type="button" class="donemdugme" data-donem="aylik" aria-pressed="true">Aylık</button>
@@ -1008,15 +1014,7 @@ footer a:hover{color:var(--murekkep)}
           <li class="yok">Otomatik fiyat yok</li>
           <li class="yok">Kopya ilan takibi yok</li>
           <li>1 mağaza</li>
-          <li>Ürün ürün net kâr analizi</li>
-          <li>Eksik ödeme için hakediş denetimi</li>
-          <li>Fazla kesilen kargo için desi denetimi</li>
-          <li>Stok bitme tahmini ve ölü stok listesi</li>
-          <li>Kampanya kârı ve barem önerisi</li>
-          <li>Zarar ve buybox kaybı uyarısı</li>
           <li class="yok">Fatura iptali yok</li>
-          <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
-          <li>Excel ile toplu maliyet girişi</li>
         </ul>
         <a class="dugme bos" href="giris.html?paket=ucretsiz" style="text-align:center">Başla</a>
       </div>
@@ -1032,15 +1030,7 @@ footer a:hover{color:var(--murekkep)}
           <li class="yok">Otomatik fiyat yok</li>
           <li>Kopya ilan takibi</li>
           <li>1 mağaza</li>
-          <li>Ürün ürün net kâr analizi</li>
-          <li>Eksik ödeme için hakediş denetimi</li>
-          <li>Fazla kesilen kargo için desi denetimi</li>
-          <li>Stok bitme tahmini ve ölü stok listesi</li>
-          <li>Kampanya kârı ve barem önerisi</li>
-          <li>Zarar ve buybox kaybı uyarısı</li>
           <li class="yok">Fatura iptali yok</li>
-          <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
-          <li>Excel ile toplu maliyet girişi</li>
         </ul>
         <a class="dugme bos" href="giris.html?paket=baslangic" style="text-align:center">Başla</a>
       </div>
@@ -1056,15 +1046,7 @@ footer a:hover{color:var(--murekkep)}
           <li>Otomatik fiyat güncelleme</li>
           <li>Kopya ilan takibi</li>
           <li>3 mağaza</li>
-          <li>Ürün ürün net kâr analizi</li>
-          <li>Eksik ödeme için hakediş denetimi</li>
-          <li>Fazla kesilen kargo için desi denetimi</li>
-          <li>Stok bitme tahmini ve ölü stok listesi</li>
-          <li>Kampanya kârı ve barem önerisi</li>
-          <li>Zarar ve buybox kaybı uyarısı</li>
           <li>BIEN ile fatura iptali (yakında)</li>
-          <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
-          <li>Excel ile toplu maliyet girişi</li>
         </ul>
         <a class="dugme dolu" href="giris.html?paket=gelismis" style="text-align:center">Başla</a>
       </div>
@@ -1080,18 +1062,24 @@ footer a:hover{color:var(--murekkep)}
           <li>Otomatik fiyat güncelleme</li>
           <li>Kopya ilan takibi</li>
           <li>5 mağaza</li>
-          <li>Ürün ürün net kâr analizi</li>
-          <li>Eksik ödeme için hakediş denetimi</li>
-          <li>Fazla kesilen kargo için desi denetimi</li>
-          <li>Stok bitme tahmini ve ölü stok listesi</li>
-          <li>Kampanya kârı ve barem önerisi</li>
-          <li>Zarar ve buybox kaybı uyarısı</li>
           <li>BIEN ile fatura iptali (yakında)</li>
-          <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
-          <li>Excel ile toplu maliyet girişi</li>
         </ul>
         <a class="dugme bos" href="giris.html?paket=profesyonel" style="text-align:center">Başla</a>
       </div>
+    </div>
+
+    <div class="herpaket">
+      <h3>Her pakette var</h3>
+      <ul>
+        <li>Ürün ürün net kâr analizi</li>
+        <li>Eksik ödeme için hakediş denetimi</li>
+        <li>Fazla kesilen kargo için desi denetimi</li>
+        <li>Stok bitme tahmini ve ölü stok listesi</li>
+        <li>Kampanya kârı ve barem önerisi</li>
+        <li>Zarar ve buybox kaybı uyarısı</li>
+        <li>Chrome eklentisi (Trendyol'un beş ekranı)</li>
+        <li>Excel ile toplu maliyet girişi</li>
+      </ul>
     </div>
 
     <p class="altyazi" style="margin-top:26px">
@@ -1233,16 +1221,26 @@ footer a:hover{color:var(--murekkep)}
     <div class="altizgara">
       <div>
         <a class="logo" href="#">
-          <svg viewBox="0 0 64 64" aria-label="STOKVIN">
-            <g fill="none" stroke="currentColor" stroke-linecap="butt">
-              <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
-              <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
-                <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
-              </g>
+      <svg viewBox="-2 -2 521 92" role="img" aria-label="STOKVIN">
+        <g fill="none" stroke="currentColor" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+          <g transform="scale(1.375)">
+            <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
+            <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+              <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
             </g>
-          </svg>
-          <span class="logoyazi">STOKVIN</span>
-        </a>
+          </g>
+          <g transform="translate(116,8)" stroke-width="13">
+            <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+            <path d="M85 6.5 V65.5 M60 6.5 H110"/>
+            <rect x="127.5" y="6.5" width="41" height="59" rx="16"/>
+            <path d="M195.5 6.5 V65.5 M234.5 6.5 L202 36 L234.5 65.5"/>
+            <path d="M254.5 6.5 L278 56.5 L301.5 6.5"/>
+            <path d="M323.5 6.5 V65.5"/>
+            <path d="M351.5 6.5 V65.5 M394.5 6.5 V65.5 M351.5 6.5 L394.5 65.5"/>
+          </g>
+        </g>
+      </svg>
+    </a>
         <p class="tanitimcumle">
           Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
           kendi ihtiyacından çıktı.
