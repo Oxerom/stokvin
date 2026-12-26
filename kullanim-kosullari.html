@@ -56,9 +56,9 @@ header{
 }
 .ustsatir{display:flex;align-items:center;gap:20px;height:68px}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0}
-.logo svg{display:block;height:30px;width:auto;color:var(--murekkep)}
-.logoyazi{font-weight:700;font-size:18px;letter-spacing:.06em;display:block}
-.logoalt{font-size:11px;color:var(--soluk);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:-3px}
+.logo svg{display:block;height:26px;width:auto;color:var(--murekkep)}
+.logoalt{font-size:11px;color:var(--soluk);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;padding-inline-start:11px;border-inline-start:1px solid var(--cizgi);line-height:22px}
+@media (max-width:480px){.logoalt{display:none}}
 nav{margin-inline-start:auto;display:flex;align-items:center;gap:24px}
 nav a{color:var(--soluk);text-decoration:none;font-size:15px;white-space:nowrap}
 nav a:hover{color:var(--murekkep)}
@@ -193,18 +193,26 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
 <header>
   <div class="kap ustsatir">
     <a class="logo" href="index.html">
-      <svg viewBox="0 0 64 64" aria-label="STOKVIN">
-        <g fill="none" stroke="currentColor" stroke-linecap="butt">
-          <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
-          <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+      <svg viewBox="-2 -2 521 92" role="img" aria-label="STOKVIN">
+        <g fill="none" stroke="currentColor" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+          <g transform="scale(1.375)">
+            <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
+            <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+              <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+            </g>
+          </g>
+          <g transform="translate(116,8)" stroke-width="13">
             <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+            <path d="M85 6.5 V65.5 M60 6.5 H110"/>
+            <rect x="127.5" y="6.5" width="41" height="59" rx="16"/>
+            <path d="M195.5 6.5 V65.5 M234.5 6.5 L202 36 L234.5 65.5"/>
+            <path d="M254.5 6.5 L278 56.5 L301.5 6.5"/>
+            <path d="M323.5 6.5 V65.5"/>
+            <path d="M351.5 6.5 V65.5 M394.5 6.5 V65.5 M351.5 6.5 L394.5 65.5"/>
           </g>
         </g>
       </svg>
-      <span>
-        <span class="logoyazi">STOKVIN</span>
-        <span class="logoalt">Kâr Paneli</span>
-      </span>
+      <span class="logoalt">Kâr Paneli</span>
     </a>
     <nav>
       <button type="button" class="menudugme" id="menudugme" aria-expanded="false" aria-controls="navliste" aria-label="Menü">&#9776;</button>
@@ -715,16 +723,26 @@ footer li a{display:inline-block;padding:7px 0;min-height:24px}
     <div class="altizgara">
       <div>
         <a class="logo" href="index.html">
-          <svg viewBox="0 0 64 64" aria-label="STOKVIN">
-            <g fill="none" stroke="currentColor" stroke-linecap="butt">
-              <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
-              <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
-                <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
-              </g>
+      <svg viewBox="-2 -2 521 92" role="img" aria-label="STOKVIN">
+        <g fill="none" stroke="currentColor" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+          <g transform="scale(1.375)">
+            <rect x="5.5" y="5.5" width="53" height="53" rx="12.5" stroke-width="7"/>
+            <g transform="translate(15.5,10) scale(0.61111)" stroke-width="13">
+              <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
             </g>
-          </svg>
-          <span class="logoyazi">STOKVIN</span>
-        </a>
+          </g>
+          <g transform="translate(116,8)" stroke-width="13">
+            <path d="M35.5 21 A14.5 14.5 0 1 0 21 35.5 L33 36.5 A14.5 14.5 0 1 1 18.5 51"/>
+            <path d="M85 6.5 V65.5 M60 6.5 H110"/>
+            <rect x="127.5" y="6.5" width="41" height="59" rx="16"/>
+            <path d="M195.5 6.5 V65.5 M234.5 6.5 L202 36 L234.5 65.5"/>
+            <path d="M254.5 6.5 L278 56.5 L301.5 6.5"/>
+            <path d="M323.5 6.5 V65.5"/>
+            <path d="M351.5 6.5 V65.5 M394.5 6.5 V65.5 M351.5 6.5 L394.5 65.5"/>
+          </g>
+        </g>
+      </svg>
+    </a>
         <p class="tanitimcumle">
           Trendyol satıcıları için net kâr, komisyon ve kargo analizi. Çalışan bir mağazanın
           kendi ihtiyacından çıktı.
