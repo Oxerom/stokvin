@@ -156,6 +156,20 @@ th{
 td{padding:13px 18px;border-bottom:1px solid var(--cizgi);white-space:nowrap}
 tbody tr:last-child td{border-bottom:0}
 .sag{text-align:end}
+/* Phone: the sample profit table becomes one card per product, so the net profit
+   column is never pushed off screen. */
+@media (max-width:760px){
+  .kaydir.kartli{box-shadow:none}
+  .kaydir.kartli::after{display:none}
+  .kartli table,.kartli tbody,.kartli tr,.kartli td{display:block}
+  .kartli table{min-width:0}
+  .kartli thead{display:none}
+  .kartli tr{padding:12px 18px;border-top:1px solid var(--cizgi)}
+  .kartli td{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:2px 0;border:0;white-space:normal}
+  .kartli td[data-ad]::before{content:attr(data-ad);font-size:13px;font-weight:400;color:var(--soluk)}
+  .kartli td:first-child{font-weight:600;padding-bottom:6px}
+  .kartli td[data-ad="Net kâr"]{font-size:19px;font-weight:700}
+}
 .rozetzarar{
   display:inline-block;padding:3px 9px;border-radius:6px;font-size:12px;font-weight:700;
   background:color-mix(in srgb,var(--zarar) 15%,transparent);color:var(--zarar);
@@ -299,15 +313,15 @@ ul.maddeler li strong,ul.maddeler li b{color:var(--yazi)}
 .herpaket ul{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:11px 24px}
 .herpaket li{position:relative;padding-inline-start:26px;font-size:15px;color:var(--soluk)}
 .herpaket li::before{content:"";position:absolute;inset-inline-start:3px;top:6px;width:11px;height:6px;border-inline-start:2px solid var(--kar);border-bottom:2px solid var(--kar);transform:rotate(-45deg)}
-details{border-bottom:1px solid var(--cizgi);padding:20px 0}
+details{border-bottom:1px solid var(--cizgi);padding:11px 0}
 details summary{
-  cursor:pointer;font-weight:600;font-size:17px;list-style:none;
+  cursor:pointer;padding:9px 0;font-weight:600;font-size:17px;list-style:none;
   display:flex;justify-content:space-between;gap:18px;align-items:flex-start;
 }
 details summary::-webkit-details-marker{display:none}
 details summary::after{content:"+";font-size:22px;color:var(--soluk);line-height:1;flex-shrink:0}
 details[open] summary::after{content:"−"}
-details p{margin-top:14px;color:var(--soluk);font-size:15.5px;max-width:74ch}
+details p{margin-top:5px;margin-bottom:9px;color:var(--soluk);font-size:15.5px;max-width:74ch}
 
 .kapanis{text-align:center;padding:86px 0}
 .kapanis .dugmeler{justify-content:center}
@@ -440,7 +454,7 @@ footer a:hover{color:var(--murekkep)}
           <div class="alt">tazmin, teslim edilemeyen gönderi, erken ödeme kesintisi</div>
         </div>
       </div>
-      <div class="kaydir">
+      <div class="kaydir kartli">
         <table>
           <thead>
             <tr>
@@ -450,19 +464,19 @@ footer a:hover{color:var(--murekkep)}
           </thead>
           <tbody>
             <tr>
-              <td>Kablosuz şarj standı</td><td class="sag">₺149,90</td><td class="sag">₺26,08</td>
-              <td class="sag">₺40,99</td><td class="sag yesil">₺30,12</td>
-              <td class="sag"><span class="rozetkar">+%20,1</span></td>
+              <td>Kablosuz şarj standı</td><td data-ad="Satış" class="sag">₺149,90</td><td data-ad="Komisyon" class="sag">₺26,08</td>
+              <td data-ad="Kargo" class="sag">₺40,99</td><td data-ad="Net kâr" class="sag yesil">₺30,12</td>
+              <td data-ad="Durum" class="sag"><span class="rozetkar">+%20,1</span></td>
             </tr>
             <tr>
-              <td>Mutfak organizatörü · 4'lü</td><td class="sag">₺69,90</td><td class="sag">₺12,16</td>
-              <td class="sag">₺10,25</td><td class="sag yesil">₺6,40</td>
-              <td class="sag" style="color:var(--soluk);font-size:13px">adet başı</td>
+              <td>Mutfak organizatörü · 4'lü</td><td data-ad="Satış" class="sag">₺69,90</td><td data-ad="Komisyon" class="sag">₺12,16</td>
+              <td data-ad="Kargo" class="sag">₺10,25</td><td data-ad="Net kâr" class="sag yesil">₺6,40</td>
+              <td data-ad="Durum" class="sag" style="color:var(--soluk);font-size:13px">adet başı</td>
             </tr>
             <tr>
-              <td>Masa lambası</td><td class="sag">₺109,00</td><td class="sag">₺18,96</td>
-              <td class="sag">₺40,99</td><td class="sag kirmizi">−₺3,10</td>
-              <td class="sag"><span class="rozetzarar">ZARAR</span></td>
+              <td>Masa lambası</td><td data-ad="Satış" class="sag">₺109,00</td><td data-ad="Komisyon" class="sag">₺18,96</td>
+              <td data-ad="Kargo" class="sag">₺40,99</td><td data-ad="Net kâr" class="sag kirmizi">−₺3,10</td>
+              <td data-ad="Durum" class="sag"><span class="rozetzarar">ZARAR</span></td>
             </tr>
           </tbody>
         </table>
@@ -710,7 +724,7 @@ footer a:hover{color:var(--murekkep)}
 
       <div class="ekran">
         <div class="ekranbas"><i></i> STOKVIN · Buybox ve fiyat</div>
-        <div class="kaydir">
+        <div class="kaydir kartli">
           <table>
             <thead>
               <tr>
@@ -720,19 +734,19 @@ footer a:hover{color:var(--murekkep)}
             </thead>
             <tbody>
               <tr>
-                <td>Kablosuz şarj standı</td><td>Rakip</td><td class="sag">₺147,90</td>
-                <td class="sag">₺149,90</td><td class="sag">₺138,00</td>
-                <td><span class="rozetkar">₺147,80'e indirdi</span></td>
+                <td>Kablosuz şarj standı</td><td data-ad="Buybox kimde">Rakip</td><td data-ad="Rakip fiyatı" class="sag">₺147,90</td>
+                <td data-ad="Senin fiyatın" class="sag">₺149,90</td><td data-ad="Tabanın" class="sag">₺138,00</td>
+                <td data-ad="Panel ne yaptı"><span class="rozetkar">₺147,80'e indirdi</span></td>
               </tr>
               <tr>
-                <td>Masa lambası</td><td>Sen</td><td class="sag">₺119,00</td>
-                <td class="sag">₺109,00</td><td class="sag">₺114,00</td>
-                <td style="color:var(--soluk);font-size:13px">buybox sende, dokunmadı</td>
+                <td>Masa lambası</td><td data-ad="Buybox kimde">Sen</td><td data-ad="Rakip fiyatı" class="sag">₺119,00</td>
+                <td data-ad="Senin fiyatın" class="sag">₺109,00</td><td data-ad="Tabanın" class="sag">₺114,00</td>
+                <td data-ad="Panel ne yaptı" style="color:var(--soluk);font-size:13px">buybox sende, dokunmadı</td>
               </tr>
               <tr>
-                <td>Mutfak organizatörü · 4'lü</td><td>Rakip</td><td class="sag">₺59,90</td>
-                <td class="sag">₺69,90</td><td class="sag">₺66,00</td>
-                <td><span class="rozetzarar">taban altı, inmedi</span></td>
+                <td>Mutfak organizatörü · 4'lü</td><td data-ad="Buybox kimde">Rakip</td><td data-ad="Rakip fiyatı" class="sag">₺59,90</td>
+                <td data-ad="Senin fiyatın" class="sag">₺69,90</td><td data-ad="Tabanın" class="sag">₺66,00</td>
+                <td data-ad="Panel ne yaptı"><span class="rozetzarar">taban altı, inmedi</span></td>
               </tr>
             </tbody>
           </table>
@@ -1006,7 +1020,7 @@ footer a:hover{color:var(--murekkep)}
     <div class="izgara dort paketler">
       <div class="paket">
         <div class="paketad">Ücretsiz</div>
-        <div class="paketfiyat">₺0 <small>/ ay</small></div>
+        <div class="paketfiyat">₺0 <small>/ 30 gün</small></div>
         <div class="paketkime">Ayda 100 siparişe kadar · 30 gün, kart istenmez</div>
         <ul>
           <li class="yok">Soru taslağı yok</li>
@@ -1187,7 +1201,7 @@ footer a:hover{color:var(--murekkep)}
       </details>
       <details>
         <summary>Aboneliği nasıl iptal ederim?</summary>
-        <p>İptal için destek@stokvin.com adresine bir e-posta yazman yeterli; telefon etmen ya da sebep açıklaman gerekmez. İptalini en geç 1 iş günü içinde yazılı olarak teyit ederiz. İptal edince ödediğin dönemin sonuna kadar panel açık kalır; o dönemin ücreti iade edilmez. Koşullar <a href="iptal-iade.html">İptal ve iade</a> sayfasında.</p>
+        <p>Panelde Paketim sayfasındaki “Aboneliği iptal et” düğmesine basman ya da destek@stokvin.com adresine e-posta yazman yeterli; telefon etmen ya da sebep açıklaman gerekmez. Düğmeyle iptal hemen işlenir, e-postayla geleni en geç 1 iş günü içinde yazılı olarak teyit ederiz. Kartından kendiliğinden para çekilmez. İptal edince ödediğin dönemin sonuna kadar panel açık kalır; o dönemin ücreti iade edilmez. Koşullar <a href="iptal-iade.html">İptal ve iade</a> sayfasında.</p>
       </details>
       <details>
         <summary>API anahtarını nereden alırım?</summary>
@@ -1281,7 +1295,7 @@ footer a:hover{color:var(--murekkep)}
       </div>
     </div>
     <div class="altson">
-      <span>© 2026 STOKVIN</span>
+      <span>© 2027 STOKVIN</span>
       <span>Trendyol, Trendyol'un tescilli markasıdır. STOKVIN bağımsız bir üründür, Trendyol ile bir bağı yoktur.</span>
       <span>Bu site Ticaret Bakanlığı Elektronik Ticaret Bilgi Sistemi'ne (ETBİS) kayıtlıdır.</span>
     </div>
@@ -1301,6 +1315,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </script>
 <!-- WhatsApp sabit butonu (24.12.2026): sağ altta hep görünür; tıklaması sayaçta "wa" olarak sayılır -->
 <a class="wa-sabit" href="https://wa.me/905519672827?text=Merhaba%2C%20STOKVIN%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın: 0551 967 28 27" title="WhatsApp ile yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-<style>.wa-sabit{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.28);transition:transform .15s}.wa-sabit:hover,.wa-sabit:focus-visible{transform:scale(1.08)}.wa-sabit svg{width:32px;height:32px;fill:#fff}@media print{.wa-sabit{display:none}}</style>
+<style>.wa-sabit{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.28);transition:transform .15s}.wa-sabit:hover,.wa-sabit:focus-visible{transform:scale(1.08)}.wa-sabit svg{width:32px;height:32px;fill:#fff}@media (max-width:760px){.wa-sabit{width:48px;height:48px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}.wa-sabit svg{width:26px;height:26px}body{padding-bottom:64px}}@media print{.wa-sabit{display:none}}</style>
 </body>
 </html>
